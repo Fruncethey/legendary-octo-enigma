@@ -98,3 +98,13 @@ Left in the bustling *genkan*, the crowd of freshmen was rapidly thinning as stu
 The guy glanced up, caught sight of Hazama's broad shoulders straining against his *gakuran*, the heavy canvas duffel bag, and the giant bamboo-wrapped rice ball still in his hand—and froze mid-motion.
 
 "Whoa," the boy breathed, his eyes lighting up like he'd just spotted a rare boss character. "Dude... you're **18**? That means we're locker neighbors! I'm **Renji Takahashi**, Class 1-B! Wait—were you just talking to *Tachibana*?! And why do you look like you could bench-press a vending machine?!"
+
+"Oh... bench press... uh, yeah... whatever that is," Hazama said, scratching the back of his head. "Well, Takahashi-kun, my name's Hazama Sarunoboru. Nice to meet you."
+
+Renji blinked once at *"whatever that is,"* then broke into a huge, delighted grin—clearly deciding Hazama was just being effortlessly humble.
+
+"Haha, 'Takahashi-kun'—you're way too polite for a guy built like a tank! Just call me **Renji**, man! Wait—can I call you **Hazama**?"
+
+He slammed his own locker shut, hooked a thumb toward the covered walkway leading to the gymnasium, and winced as the last handful of straggling freshmen jogged past them.
+
+"Also, uh, we've got like two minutes before the teachers start glaring at stragglers. Hurry up and swap into your *uwabaki*—I'll wait up and walk over with you!"
