@@ -196,3 +196,17 @@ Aoi slowly turned around. Her chestnut ribbon was still immaculate, her posture 
 She took a step closer, tilting her chin up to look him in the eye.
 
 "Care to explain *both* leaving your shoes in the middle of the floor *and* shouting in the middle of my Freshman Representative speech, Sarunoboru-kun?"
+
+"Cuz, I ran into you! And I know you!" Hazama said earnestly. "And about the shoes, I left 'em here cuz I was in a rush. Sorry bout that."
+
+Aoi's sharp glare faltered. Caught completely off-guard by his blunt, genuine apology—and the way he said *"And I know you!"* like it was the simplest, most natural thing in the world—her cheeks flushed pink all over again. She quickly looked away toward the shoe cubbies.
+
+"W-well, you're not supposed to yell out loud in the middle of a ceremony just because you recognize someone," she muttered, her voice losing half its bite.
+
+With a small, exasperated sigh, she marched over to **Locker #18**, set his dirt-scuffed shoes neatly inside, and clicked the little door shut. "There. Number eighteen. Don't forget where they are at the end of the day."
+
+Behind Hazama, Renji's eyebrows shot up in silent, wide-eyed disbelief—clearly stunned that Hazama had just defused Aoi Tachibana in five seconds flat.
+
+Upstairs, a faint chime echoed down the stairwell. Aoi immediately snapped back into hyper-organized mode, adjusting her satchel strap and turning toward the East Wing stairs.
+
+"That's the homeroom bell—we're going to be late if we don't move," she said briskly, glancing back over her shoulder at Hazama and Renji. "Come on, both of you. And Sarunoboru-kun... please tell me you at least know how to sit quietly at a desk?"
