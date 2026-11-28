@@ -1,11 +1,11 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 10 (Inside Hazama's House)
+- **Story Status:** Chapter 1 — Scene 10 (Sarunoboru House, Pre-Lunch)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 10:48 AM
+- **Time of Day:** 10:50 AM
 - **Weather:** Crisp spring morning
-- **Location:** Inside the Sarunoboru House (*Kichijoji-Minamicho 2-chome*, Tokyo)
+- **Location:** Sarunoboru House (*Kichijoji-Minamicho 2-chome*, Tokyo)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (just stepped inside the entryway with his heavy duffel bag and warm melonpan)
-  - **Hazama's Mother** (in the kitchen doorway with a dish towel, unpacking boxes)
-- **Immediate Situation:** Hazama walked into his house. His mother welcomed him home and asked how his first day was, if he made any friends, and about the melonpan in his hand.
+  - **Hazama Sarunoboru** (in the entryway/living room)
+  - **Hazama's Mother** (cooking lunch in the kitchen)
+- **Immediate Situation:** Hazama told his mom he made friends and school was pretty good. She told him to change out of his uniform and wash up before lunch, and that he has the afternoon free to explore the neighborhood or train.

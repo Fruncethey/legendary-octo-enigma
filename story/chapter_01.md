@@ -720,3 +720,9 @@ With a final flutter of her chestnut ribbon, Aoi hurried down the sunlit lane to
 Hazama pushed open the front door and stepped into the cozy entryway (*genkan*) of the Sarunoboru house. Cardboard moving boxes were still stacked neatly along the hallway wall, though through the living room's sliding glass door, a weathered wooden training post from the mountains had already been planted in the small backyard.
 
 "Welcome home, Hazama!" his mother called out, popping her head out of the kitchen with a dish towel over one shoulder and a warm, bright smile. "You're home early! How was your very first day at city high school? Did you make any friends—and... wait, is that a *melonpan* in your hand?"
+
+"Yep," Hazama said. "It's pretty good. And uh, I guess I did make friends."
+
+His mother's face lit up with relief and pride. "Oh, I'm so glad, Hazama! Your father was worried you'd get into a wrestling match with the train station or something on your very first morning."
+
+She smiled warmly as she turned back toward the stove, where a pot of miso soup was simmering. "Go change out of your uniform and wash up—lunch will be ready in ten minutes. After that, you've got the whole afternoon free if you want to explore the neighborhood or get some training in!"
