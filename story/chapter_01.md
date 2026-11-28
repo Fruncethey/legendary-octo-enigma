@@ -54,3 +54,15 @@ Aoi had already taken two hurried steps toward the iron gates when his words reg
 She let out a sharp, stressed breath, glancing down at her wristwatch again before her gaze flicked over his strained *gakuran* collar and the shiny new first-year pin on his lapel. Despite her irritation, her shoulders dropped a fraction—clearly, she couldn't just leave a completely lost freshman wandering around outside on Entrance Ceremony morning, especially not after he'd saved her face from meeting the pavement.
 
 "Wait—don't tell me you don't even know where the shoe lockers or the gymnasium are," Aoi said, squinting up at him suspiciously. "What class are you in, anyway? And what's your name?"
+
+"Uh, class? No idea," Hazama replied. "And, my name is Sarunoboru Hazama. What's yours?"
+
+Aoi's jaw dropped slightly. "You *don't know your own class?!* Did you not read the acceptance packet? Or look at the schedule? Or—never mind, I don't even want to know."
+
+She pressed two fingers to her temple, exhaled sharply, and then straightened her shoulders with practiced poise.
+
+"Tachibana. Aoi Tachibana," she said crisply, glancing once more at her watch—8:21. Her eyes widened. "Look, Sarunoboru-kun, the class rosters are posted on the board right by the shoe lockers inside the main entrance, and the gym is straight past the courtyard. Since I am *apparently* the only responsible person within fifty meters—and since you did catch my pamphlets—just grab your bag and follow me!"
+
+She turned briskly toward the open school gates, balancing the pamphlets in one arm while gripping her satchel strap with the other, then glanced back over her shoulder at him.
+
+"Wait—you *do* have indoor shoes in that giant bag, right?"

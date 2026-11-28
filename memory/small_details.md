@@ -9,6 +9,7 @@
 ## Running Gags, Nicknames & Inside Jokes
 - Hazama's grandfather packed his school bag with "city survival essentials" (including a bamboo-wrapped cinderblock-sized bento, a wooden training talisman, and a thermos of bitter mountain herb tea).
 - Hazama refers to the JR Chuo Line automatic ticket gate as "the snapping iron jaw" because he accidentally tried to vault over it this morning before a station attendant stopped him.
+- Aoi calls him **"Sarunoboru-kun"** (she's the first person at Sakuramachi High to learn his name).
 
 ## Character Quirks, Preferences & Allergies
 - **Hazama:** Eats enormous portions; treats polite city gestures like martial arts etiquette; struggles with buttons on his tight gakuran collar.
