@@ -341,3 +341,19 @@ She cleared her throat sharply, trying—and failing—to hide the bright red fl
 She paused, squinting at Hazama's completely earnest, unblinking face, and let out a tiny, helpless breath.
 
 "Wait... are you actually serious? You really want to come with me to the Student Council room right now?!"
+
+"Oh yeah, for sure!" Hazama said without a second's hesitation.
+
+Aoi let out a long, resigned groan, while Renji gave Hazama a dramatic two-finger salute from the doorway. *"Good luck in the lion's den, Hazama! I'll be in the courtyard checking out booths—find me if you survive!"*
+
+Aoi led Hazama out into the hall and up the stairs to the **3rd Floor, Student Council Room**. As they reached the heavy wooden door, she stopped for one second and whispered frantically under her breath:
+
+*"Okay, listen—the President is **Reina Kisaragi**, a second-year. She's super strict and intimidating, so be polite, don't yell, and for the love of everything, do not get into a fighting stance!"*
+
+She knocked twice, slid the door open, and stepped inside.
+
+The Student Council Room was bright and orderly, lined with neatly labeled binders, a whiteboard already marked with *Spring Club Budget*, and the warm, earthy scent of roasted green tea. Sitting behind the main desk at the far end was **Reina Kisaragi**—sleek raven-black hair, crisp blazer with a gold President pin, resting her chin lightly on steepled fingers.
+
+"Good morning, Tachibana-san," Reina said smoothly, her calm dark-violet eyes lifting from a clipboard—before landing squarely on Hazama's broad shoulders and strained *gakuran* collar.
+
+Reina's gaze lingered for a quiet beat. "And... who is this?"
