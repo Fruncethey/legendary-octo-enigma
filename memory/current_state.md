@@ -1,12 +1,13 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 4 -> 5 (Heading to Class 1-B)
+- **Story Status:** Chapter 1 — Scene 5 (Class 1-B Homeroom)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 9:00 AM
-- **Weather:** Crisp spring morning
-- **Location:** Main Building Entrance (*Genkan*), by the East Wing stairs
+- **Time of Day:** 9:03 AM
+- **Weather:** Crisp spring morning, bright sunlight through the classroom windows
+- **Location:** Class 1-B Homeroom (2nd Floor, East Wing, Sakuramachi High School)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (wearing white *uwabaki*; outdoor shoes now neatly inside Locker #18)
-  - **Renji Takahashi** (amazed that Hazama defused Aoi so easily)
-  - **Aoi Tachibana** (blushing slightly, turning toward the East Wing stairs to Class 1-B)
-- **Immediate Situation:** Aoi put Hazama's outdoor shoes into Locker #18, the homeroom bell rang, and she's leading Hazama and Renji up to Class 1-B—asking Hazama if he at least knows how to sit quietly at a desk.
+  - **Hazama Sarunoboru** (standing by the back-row window desk)
+  - **Aoi Tachibana** (standing beside the adjacent desk, staring at the name slips in disbelief)
+  - **Renji Takahashi** (in his middle-row seat across the room)
+  - **Ms. Mizuki** (Class 1-B homeroom teacher, sorting handouts at the front lectern)
+- **Immediate Situation:** They arrived at Class 1-B and just discovered their assigned seats are right next to each other in the back row by the window. Aoi just whispered in disbelief: *"We're seat neighbors?!"*

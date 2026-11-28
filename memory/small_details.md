@@ -20,7 +20,8 @@
 - **Class:** 1-B (2nd Floor, East Wing)
 - **Hazama's Shoe Locker:** #18 (Aoi neatly put his dirt-scuffed outdoor shoes inside #18 for him.)
 - **Renji Takahashi's Shoe Locker:** #19 (right next to Hazama)
-- **Hazama's Homeroom Seat:** Back row by the window (next to Aoi Tachibana, though neither knows this yet).
+- **Hazama's Homeroom Seat:** Back row by the window (right next to Aoi Tachibana — both just discovered this).
+- **Renji Takahashi's Homeroom Seat:** Middle row.
 
 ## Notable Texts & Messages
 - *(None yet)*

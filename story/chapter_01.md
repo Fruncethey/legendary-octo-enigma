@@ -210,3 +210,20 @@ Behind Hazama, Renji's eyebrows shot up in silent, wide-eyed disbelief—clearly
 Upstairs, a faint chime echoed down the stairwell. Aoi immediately snapped back into hyper-organized mode, adjusting her satchel strap and turning toward the East Wing stairs.
 
 "That's the homeroom bell—we're going to be late if we don't move," she said briskly, glancing back over her shoulder at Hazama and Renji. "Come on, both of you. And Sarunoboru-kun... please tell me you at least know how to sit quietly at a desk?"
+
+"Oh, of course I do. Who do you take me for?" Hazama replied indignantly.
+
+"I'll believe it when I see it," Aoi muttered, giving him a skeptical side-eye before leading the way up the East Wing stairs.
+
+They slipped through the sliding door of **Class 1-B** just ahead of the late rush. Morning sunlight poured through the tall classroom windows, framing drifting cherry blossom petals outside. Rows of wooden desks filled the room, each marked with a neat white name slip taped to the corner, while a cheerful, coffee-clutching young homeroom teacher—**Ms. Mizuki**—sorted handouts at the front lectern.
+
+"Whoa, middle row!" Renji whispered, spotting his name slip. He shot Hazama a quick grin and a thumbs-up—*"Catch you at break, Hazama!"*—before weaving through the desks.
+
+Aoi headed straight toward the back row by the window, checking the name slips as she went. She stopped right beside the very last two desks.
+
+First, she read the slip on the desk right next to the window: **Sarunoboru Hazama**.
+Then she read the slip on the desk immediately beside it: **Tachibana Aoi**.
+
+Aoi stood completely still for two full seconds. Slowly, she turned her head to look at Hazama, her left eye giving a tiny, defeated twitch.
+
+"You have *got* to be kidding me," she whispered. "We're seat neighbors?!"
