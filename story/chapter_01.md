@@ -582,3 +582,15 @@ And right beside him, the sharp *click* of Aoi's pastel-yellow rabbit pen cut th
 Aoi's clipboard lowered an inch. Her cheeks flushed a sharp, indignant pink as she stared straight at Hazama.
 
 "S-Sarunoboru-kun!!" Aoi snapped, her voice rising half an octave. "You can't just walk up and touch someone's face out of nowhere like that! What were you thinking?!"
+
+"I can't? Oh, I'm sorry, Hoshino-san," Hazama said earnestly.
+
+Mio blinked rapidly, still pink-cheeked, and waved both hands in front of her smock. "N-no, it's okay! Really, I didn't mind—I just got startled, that's all! Thank you for getting the paint off, Sarunoboru-kun..."
+
+Aoi let out a sharp, awkward cough and looked away toward the fountain, suddenly seeming very aware of how loud she had just yelled. "A-anyway... in the city, you're supposed to *tell* people they have something on their face instead of wiping it yourself. Just... remember that next time."
+
+Renji lowered his hands from his mouth and leaned back against the cherry tree trunk, grinning like a Cheshire cat. *"Man, you're gonna break this entire school before lunchtime, Hazama."*
+
+A warm spring breeze swept through the courtyard, sending a fresh flurry of cherry blossom petals drifting down over the booth. Aoi checked her wristwatch—**10:10 AM**—and tucked her clipboard under her arm.
+
+"Well, our deliveries are officially finished," Aoi said, glancing between Hazama and Renji. "I have to go report back to President Kisaragi—are you coming back up with me, Sarunoboru-kun, or are you going to look around the booths with Takahashi-kun?"
