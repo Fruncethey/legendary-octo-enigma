@@ -365,3 +365,13 @@ Aoi visibly exhaled in relief beside him—no yelling, no fighting stance. She s
 Reina accepted the sheets with a smooth nod, took a slow, unhurried sip from a porcelain cup of roasted green tea, and folded her hands over the desk. Her dark-violet eyes studied Hazama with quiet, unreadable amusement.
 
 "Sarunoboru-kun," Reina said evenly. "I doubt you climbed all the way up to the third floor just to watch Tachibana-san deliver attendance sheets. What brings you to the Student Council room on your very first morning?"
+
+"Oh no, I walked up the stairs," Hazama corrected seriously. "But anyway, I'm here because I wanna join this club."
+
+Beside him, Aoi silently slid one hand over her face.
+
+Reina paused mid-blink. A tiny, genuine spark of dry amusement flickered in her dark-violet eyes, and a soft, quiet chuckle escaped her. "Walked up the stairs. Noted."
+
+She leaned forward slightly, resting her chin in one palm as she looked Hazama over with newfound interest.
+
+"First of all, the Student Council isn't a club, Sarunoboru-kun," Reina said smoothly. "Second... I'm curious. Most freshmen built like you get dragged straight to the Judo or Karate dojo before they even finish putting their shoes away. Why the Student Council?"
