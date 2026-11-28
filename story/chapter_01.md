@@ -227,3 +227,19 @@ Then she read the slip on the desk immediately beside it: **Tachibana Aoi**.
 Aoi stood completely still for two full seconds. Slowly, she turned her head to look at Hazama, her left eye giving a tiny, defeated twitch.
 
 "You have *got* to be kidding me," she whispered. "We're seat neighbors?!"
+
+"Oh! You're my neighbor? That's good thing!" Hazama said brightly.
+
+Aoi froze, blinking up at him—waiting for the punchline, and then slowly realizing there wasn't one. He was just genuinely happy about it.
+
+Her face went bright pink all the way to the tips of her ears. She abruptly pulled out her chair, sat down stiffly, and busied herself straightening her satchel on the desk hook.
+
+"W-what's so good about it?!" she mumbled, staring straight ahead at the chalkboard. "I'm not going to let you copy my notes or eat giant rice balls during class, just so you know!"
+
+Up at the front lectern, **Ms. Mizuki** clapped her hands twice. "Alright, Class 1-B! Take your seats, everyone! Welcome to Sakuramachi High!"
+
+She took a quick sip from her coffee mug and beamed across the room. "Since it's day one, let's keep things easy—quick ten-second self-introductions! Name, where you're from, and one thing you're looking forward to. Front row by the door, start us off!"
+
+As the first student stood up at the front, Aoi clicked her pastel-yellow rabbit pen nervously and leaned slightly toward Hazama's desk without looking at him.
+
+*"Hey..."* she whispered under her breath. *"When it gets to our row... just say your name, your middle school, and something normal like 'looking forward to clubs,' okay? Do you actually have a plan?"*
