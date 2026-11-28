@@ -460,3 +460,23 @@ She gestured toward the corner of the room, where three tall, heavy cardboard bo
 Aoi eyed the heavy boxes, then glanced at Hazama's broad shoulders and let out a small, reluctant sigh as she picked up the clipboard.
 
 "I'll carry the checklist and lead the way," Aoi muttered, still slightly pink around the ears. "Just—please don't try to carry everything at once and throw your back out on day one, okay?"
+
+With one smooth, effortless motion, Hazama scooped up **all three heavy cardboard boxes** and hooked **both metal folding-table frames** under his other arm, hoisting the entire tower without so much as a grunt.
+
+"Hm? What'd you say?" Hazama asked calmly.
+
+Aoi's jaw dropped. Beside her, Reina paused with her teacup halfway to her mouth, her dark-violet eyes widening a fraction in quiet, genuine awe.
+
+"Well," Reina murmured softly, a tiny smile curving her lips. "That certainly solves our staffing shortage."
+
+Aoi blinked twice, snapped her mouth shut, and quickly hurried to hold the Student Council door open for him. "N-nothing! Just—watch the doorframe on your way out, okay?!"
+
+They made their way down the stairs and out into the **Courtyard**, which was buzzing with energy under the blooming cherry trees. Colorful club banners fluttered in the spring breeze while upperclassmen handed out flyers and shouted recruitment pitches.
+
+The moment Hazama stepped into the sunlight carrying an entire moving truck's worth of supplies in one trip, half the courtyard went quiet and turned to stare.
+
+From across the square, Renji spotted them and waved both arms wildly. *"YO, HAZAMA! YOU SURVIVED!!"*
+
+Before Renji could jog over, a loud, booming voice cut through the chatter from the **Karate Club booth**—where a banner reading *Sakuramachi Karate — Test Your Spirit!* hung over a stack of wooden breaking boards.
+
+A muscular, spiky-haired upperclassman in a crisp white *karate gi* strode over with a huge, competitive grin. "Hey, Tachibana—thanks for the delivery! Wait... who's the human forklift?!"

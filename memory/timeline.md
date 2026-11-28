@@ -13,3 +13,4 @@
 - **9:37 AM:** Hazama insists on joining the Student Council; Aoi brings him to the 3rd-floor Student Council Room, where they meet President **Reina Kisaragi**.
 - **9:43 AM:** Reina puts Hazama on a 1-week **Student Council trial run** as a General Affairs helper—supervised by Aoi.
 - **9:47 AM:** Hazama fills out his application (`Name: Hazam Sarunoboru`, `Class: uhhh 1-B?`, `Reason: Aoi Tachibana`), mortifying Aoi and delighting Reina.
+- **9:55 AM:** Hazama effortlessly carries 3 heavy boxes and 2 folding tables at once down to the courtyard, drawing stares from everyone—including the Karate Club Captain.

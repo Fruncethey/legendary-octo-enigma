@@ -1,12 +1,13 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 6 (Student Council Room — First Task)
+- **Story Status:** Chapter 1 — Scene 7 (School Courtyard / Club Recruitment Booths)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 9:49 AM
-- **Weather:** Crisp spring morning
-- **Location:** Student Council Room (3rd Floor, Main Building, Sakuramachi High School)
+- **Time of Day:** 9:55 AM
+- **Weather:** Crisp spring morning, cherry blossom petals drifting across the courtyard
+- **Location:** Sakuramachi High School Courtyard (near the Karate Club & Art Club recruitment booths)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (standing near the stack of 3 heavy supply boxes & 2 metal folding-table frames)
-  - **Aoi Tachibana** (holding the clipboard checklist, ready to lead the way down to the courtyard)
-  - **Reina Kisaragi** (2nd-year Student Council President, smiling from her desk)
-- **Immediate Situation:** Reina assigned Hazama and Aoi their first task: delivering 3 heavy supply boxes and 2 folding tables down to the Karate Club and Art Club booths in the courtyard. Aoi picked up the clipboard and asked Hazama not to try carrying everything at once and throw his back out.
+  - **Hazama Sarunoboru** (effortlessly carrying all 3 heavy boxes and 2 metal folding tables at once)
+  - **Aoi Tachibana** (walking beside Hazama with the Student Council clipboard)
+  - **Renji Takahashi** (waving from across the courtyard)
+  - **Karate Club Captain** (spiky-haired upperclassman in a white *karate gi*, grinning at Hazama)
+- **Immediate Situation:** Hazama lifted everything at once without breaking a sweat, leaving Reina and Aoi stunned. Now out in the courtyard, half the freshmen are staring, Renji is waving, and the Karate Club Captain just walked over asking Aoi: *"Who's the human forklift?!"*
