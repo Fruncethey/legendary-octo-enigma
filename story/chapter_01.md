@@ -626,3 +626,17 @@ She spun back around and marched up the final three steps, muttering furiously u
 Inside, **Reina Kisaragi** looked up from her desk. She took one glance at Aoi's glowing red face and Hazama's completely calm, cheerful expression, and a slow, knowing smile curved her lips.
 
 "My... that was fast," Reina purred softly, resting her chin in her palm. "Did the boxes put up a fight, or did 'Hazam'-kun say something else?"
+
+"The boxes put up a fight, but *IIIIIIII* beat 'em!" Hazama declared, shooting Reina a big, earnest wink. "See? Even I can speak like a city man!"
+
+For half a second, Reina Kisaragi actually blinked in stunned silence—and then she let out a genuine, melodic laugh, covering her mouth with one hand as her shoulders shook.
+
+"Pfft—ah, my apologies," Reina said, her dark-violet eyes dancing with amusement. "Yes, 'Hazam'-kun. You're practically a native Tokyoite already."
+
+Beside him, Aoi stared at Hazama's wink in utter bewilderment. "Who taught you to wink like that?! And why are you winking at the *President*?!"
+
+Flustered all over again, Aoi quickly set her clipboard neatly on Reina's desk. "A-anyway! Both deliveries are complete, checked off, and he didn't break a single piece of school property!"
+
+Reina lowered her hand and smiled warmly at them both. "Wonderful work, you two. That's everything for today's duties, so you're free to head home. Just remember to get Ms. Mizuki's signature on your application by Friday, 'Hazam'-kun."
+
+Aoi nodded briskly, slinging her leather satchel over her shoulder and glancing sideways at Hazama. "Well... I'm heading down to the shoe lockers to go home. Are you walking toward Kichijoji Station too, Sarunoboru-kun?"
