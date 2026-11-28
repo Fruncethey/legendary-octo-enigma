@@ -116,3 +116,17 @@ Renji blinked, then let out a short, amused laugh. "Dude, you really have zero i
 He tapped the top of Hazama's open cubby labeled **18** with his knuckles, nodding toward the white *uwabaki* in Hazama's hand.
 
 "Just toss your outside shoes in there, slip those on, and stick with me. By the way..." Renji's eyes flicked curiously from Hazama's sturdy, dirt-scuffed outdoor shoes to the giant bamboo-wrapped rice ball. "Where'd you even transfer from? You've got serious mountain-hermit energy."
+
+"Transfer???... uh... I dunno. I've only been homeschooled," Hazama admitted.
+
+Renji's jaw dropped open so fast he nearly bit his tongue. "Wait—*WHAT?!* Homeschooled?! Like, you've *never* been to a regular school before?!"
+
+Before Hazama could even blink, Renji's eyes lit up with pure, unfiltered awe, as if he had just stumbled upon a mythical creature in the shoe-locker hallway.
+
+"Dude, that explains *everything*!" Renji whispered loudly, grabbing his own bag. "Okay, listen up—crash course! Stick with me, copy whatever everyone else does, and whatever you do, don't fall asleep during the principal's speech!"
+
+"Hey! You two at lockers 18 and 19!"
+
+A stern-looking teacher in a rumpled gray suit with a clipboard rounded the corner of the *genkan*, glaring at them over his glasses. "Ceremony starts in sixty seconds! Get a move on!"
+
+Renji flinched. *"Crap, that's Mr. Kurosawa!"* he hissed under his breath, waving frantically at Hazama's feet. "Shoes, man, shoes! Put 'em on and let's bolt!"

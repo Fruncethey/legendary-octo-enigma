@@ -2,10 +2,11 @@
 
 - **Story Status:** Chapter 1 — Scene 2 (Genkan / Shoe Lockers #18 & #19)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 8:28 AM
+- **Time of Day:** 8:29 AM
 - **Weather:** Crisp spring morning
 - **Location:** Main Building Entrance (*Genkan*), Shoe Lockers #18–19, Sakuramachi High School
 - **Characters Present:**
-  - **Hazama Sarunoboru** (still at Locker #18 with his *uwabaki* in hand, outdoor shoes still on)
-  - **Renji Takahashi** (waiting by Locker #19 to guide Hazama to the gym)
-- **Immediate Situation:** Renji pointed out the covered walkway to the gymnasium, reminded Hazama to put his outdoor shoes in Locker #18 and put on his *uwabaki*, and asked where Hazama moved from ("You've got serious mountain-hermit energy").
+  - **Hazama Sarunoboru** (at Locker #18, outdoor shoes still on, holding *uwabaki*)
+  - **Renji Takahashi** (ready to bolt to the gym)
+  - **Mr. Kurosawa** (stern teacher with clipboard, glaring from the corner)
+- **Immediate Situation:** Hazama revealed he's only ever been homeschooled. Renji was amazed, gave him a 5-second crash course, and then Mr. Kurosawa yelled at them to hurry to the gym. Renji is urging Hazama to put his *uwabaki* on and run.

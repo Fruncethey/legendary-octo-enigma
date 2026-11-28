@@ -7,7 +7,7 @@
   - Kinda stupid / academically clueless, literal-minded, and socially awkward in a city setting.
   - Doesn't understand modern city norms, slang, trains, or subtle romantic cues.
   - Earnest, honorable, and fearless—treats everyday high school problems like martial arts challenges.
-- **Background:** Raised in a remote mountain village with his parents and his strict martial-arts master grandfather. Moved to Tokyo (Kichijoji) because his father got a new job in the city.
+- **Background:** Raised in a remote mountain village with his parents and his strict martial-arts master grandfather. Homeschooled his entire life—never attended a regular school before. Moved to Tokyo (Kichijoji) because his father got a new job in the city.
 - **Skills:** Exceptionally strong, fast, and skilled in traditional mountain martial arts (absurd reflexes, balance, grip strength, and endurance).
 - **Club / After-School:** Undecided (First day of school).
 - **Likes:** Huge portions of food, mountain air, training, honest people.

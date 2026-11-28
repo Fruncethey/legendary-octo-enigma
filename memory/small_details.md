@@ -12,7 +12,7 @@
 - Aoi calls him **"Sarunoboru-kun"** (she's the first person at Sakuramachi High to learn his name).
 
 ## Character Quirks, Preferences & Allergies
-- **Hazama:** Eats enormous portions; treats polite city gestures like martial arts etiquette; struggles with buttons on his tight gakuran collar.
+- **Hazama:** Eats enormous portions; treats polite city gestures like martial arts etiquette; struggles with buttons on his tight gakuran collar; **homeschooled his entire life (has never been to a regular school before)**.
 - **Aoi Tachibana:** Obsessively punctual (currently 2 minutes behind her own schedule); uses a pastel-yellow rabbit clip-on pen; secretly loves melonpan.
 
 ## Seating Chart, Lockers & Everyday Logistics
