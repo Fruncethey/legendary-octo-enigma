@@ -78,3 +78,15 @@ She picked up her pace, leading him through the wide iron gates of Sakuramachi H
 Her finger stopped dead on the **Class 1-B** sheet. She blinked once, leaned closer to double-check the kanji, and then slowly turned her head to stare up at Hazama in sheer disbelief.
 
 "You're... in **1-B**?" she said, her voice rising half an octave. "That's *my* class. We're in the exact same homeroom?!"
+
+"Ah... homeroom, yes..." Hazama trailed off, tilting his head. "Is that... a good thing?"
+
+Aoi opened her mouth, ready to snap something sharp—and then paused, looking at his completely earnest, clueless expression. Her ears went the faintest shade of pink as she cleared her throat and looked away.
+
+"It means we have the same main classroom and the same teacher for the entire school year," she said briskly, tapping her pen against the pamphlets. "As for whether it's a *good* thing... that depends entirely on whether you plan on eating giant mountain rice balls in the middle of class."
+
+Before she could say more, the overhead speakers crackled to life with a crisp **school chime**, followed by a teacher's voice booming from the courtyard: *"All incoming first-years, five minutes until the Entrance Ceremony! Please change into your indoor shoes and proceed to the gymnasium!"*
+
+Aoi's eyes went wide as she snapped her gaze up to the wall clock—**8:25 AM**.
+
+"Five minutes?! I'm actually going to be late!" she yelped, already backing away toward the covered walkway leading to the gym. She pointed furiously toward the rows of wooden cubbies on the left. "Your locker is **number 18**—put your outdoor shoes in there, slip on your white ones, and just follow the crowd to the gym! And... and don't do anything weird during my speech, okay?!"
