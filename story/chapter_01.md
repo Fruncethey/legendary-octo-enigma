@@ -154,3 +154,13 @@ Up at the podium, the principal finally wrapped up his long-winded welcome addre
 Polite applause rippled across the gymnasium. Aoi walked briskly up to the podium, her back straight, her crimson ribbon neat, and her index cards held firmly in both hands. Just before she spoke, her eyes flicked down to the back row of Class 1-B—catching Hazama's eye for a split second—before she cleared her throat.
 
 "Good morning, Principal, teachers, and fellow first-years," Aoi began, her voice clear and ringing nicely through the speakers. "As we step into a new chapter at Sakuramachi High..."
+
+"OH... I know her. I ran into her earlier!" Hazama announced, his voice carrying clearly across the quiet back rows of the gymnasium.
+
+Half of Class 1-B's back rows whipped their heads around to stare at him.
+
+Up on stage, Aoi's smooth speech hitched for a fraction of a second—*"...and strive together toward a bright—"*—her left eye twitching violently as her cheeks turned bright crimson. She tightened her grip on the index cards until her knuckles went white, powered straight through the next sentence with terrifying composure, and aimed a laser-focused glare straight at Hazama's chair.
+
+Beside him, Renji sank three inches lower into his folding chair, clapping a hand over his face before peeking at Hazama through his fingers.
+
+*"Shhh! Dude, why'd you say that out loud?!"* Renji hissed frantically. *"Wait—you actually ran into Tachibana earlier?! Like, literally?!"*
