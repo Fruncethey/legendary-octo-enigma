@@ -1,13 +1,12 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 5 -> 6 (Homeroom Dismissed)
+- **Story Status:** Chapter 1 — Scene 5 (Class 1-B Homeroom, Post-Dismissal)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 9:25 AM
-- **Weather:** Crisp spring morning, bright sunlight
+- **Time of Day:** 9:27 AM
+- **Weather:** Crisp spring morning
 - **Location:** Class 1-B Homeroom (2nd Floor, East Wing, Sakuramachi High School)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (back-row window desk; just received his Orientation Packet & Club Recruitment Flyers)
-  - **Aoi Tachibana** (seated next to Hazama, asking about his club remark)
-  - **Renji Takahashi** (middle row, packing up his bag)
-  - **Ms. Mizuki** (gathering her mug and notes at the front)
-- **Immediate Situation:** Hazama's booming *"I'M FROM MY HOUSE!"* introduction cracked up the whole class (and made Aoi hide her face). Ms. Mizuki just dismissed Class 1-B early for the day; club booths are open in the courtyard until noon. Aoi just asked Hazama if he actually meant what he said about joining a club or only said it because she told him to.
+  - **Hazama Sarunoboru** (by his back-row window desk with his Orientation Packet & heavy duffel bag)
+  - **Aoi Tachibana** (standing by her desk, ready to head to the Student Council room with ceremony attendance sheets)
+  - **Renji Takahashi** (leaning on the desk in front of Hazama)
+- **Immediate Situation:** Aoi is heading to the Student Council room to drop off attendance sheets. Renji just asked Hazama whether he wants to go check out the courtyard club booths together or head straight home.

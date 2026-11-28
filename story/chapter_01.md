@@ -273,3 +273,15 @@ Ms. Mizuki tapped a neat stack of **Orientation Packets & Club Recruitment Flyer
 As the stack of flyers reached the back row, Aoi lifted her head, slid Hazama's packet onto his desk, and eyed his broad shoulders skeptically.
 
 "A club, huh...?" she muttered, tapping her pastel-yellow rabbit pen against her chin. "Did you actually mean that, or did you only say it because I told you to?"
+
+"Cuz you told me to," Hazama answered plainly.
+
+Aoi blinked, her cheeks warming slightly again as she let out a small, defeated sigh. "I didn't mean you had to follow my exact words like a checklist... Though, honestly, joining a club isn't a bad idea if you actually want to make friends here."
+
+Before she could say more, Renji came bouncing over to their corner, slinging his bag over one shoulder with a huge grin.
+
+"Yo, 'Man From His House'! That intro was *legendary*!" Renji laughed, resting an elbow on the empty desk in front of Hazama. "Hey, Tachibana—you heading down to the Student Council room, or are you checking out the courtyard booths?"
+
+"Student Council room first—I have to drop off the ceremony attendance sheets," Aoi replied, standing up and neatly tucking her pastel-yellow rabbit pen into her pocket. She shot Renji a warning look, then glanced at Hazama. "Try not to let him get kidnapped by three different sports clubs at once, Takahashi-kun."
+
+"Hey, no promises—look at the guy!" Renji grinned, nudging Hazama's arm. "So what do you say, Hazama? Wanna go check out the courtyard club booths and see what kind of stuff this school's got, or are you heading straight home?"
