@@ -389,3 +389,21 @@ Before Aoi could protest, Reina slid open a desk drawer, pulled out a crisp **St
 "P-President?!" Aoi squeaked in horror. "You're actually giving him an application?!"
 
 "We have an opening for a General Affairs helper," Reina said smoothly, eyeing Hazama's broad shoulders. "Fair warning, Sarunoboru-kun: it's mostly hauling heavy event crates, mediating between rowdy club captains, and surviving Tachibana-san's color-coded schedules. Still interested?"
+
+"Sure! All I understood was 'Tachibana-san,' so that's all I need to hear!" Hazama said cheerfully.
+
+Aoi short-circuited on the spot. Her mouth opened and closed twice without a sound, her face turning so red it practically radiated heat as she gripped the edge of Reina's desk for balance.
+
+"W-w-what are you saying in front of the President?!" Aoi stammered, waving both hands frantically. "S-stop phrasing things like—like—!"
+
+Reina covered her mouth with the back of one hand, her shoulders shaking softly with silent, delighted laughter. "My, my," she murmured, her dark-violet eyes gleaming. "How refreshingly direct."
+
+Lowering her hand, Reina tapped the **Student Council Provisional Application** on the desk. "In that case, Sarunoboru-kun, just fill in your name, class, and a brief reason for applying, and bring it back with your homeroom teacher's signature by Friday. Starting today, you're on a one-week **trial run**."
+
+Aoi whipped her head toward Reina in panic. "A *trial run*?! Wait—if he's on a trial run, who's supposed to supervise him?!"
+
+Reina took a serene sip of her roasted green tea and smiled innocently at Aoi. "Why, our top first-year candidate from Class 1-B, of course. You two are seat neighbors anyway, aren't you?"
+
+Aoi looked like she wanted the floor to swallow her whole. Slowly, she turned back to Hazama, eyeing the ballpoint pen and the blank form in front of him with deep dread.
+
+"W-wait... Sarunoboru-kun, you *do* know how to fill out a basic form, right? Name, Class 1-B, and a *normal* sentence for 'reason for applying'?"

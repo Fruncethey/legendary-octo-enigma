@@ -4,7 +4,7 @@
 - *(None yet)*
 
 ## Promises & Plans
-- **8:30 AM Today:** First-Year Entrance Ceremony begins in the Sakuramachi High gymnasium.
+- **Friday, April 12:** Turn in Hazama's Student Council Provisional Application (needs Ms. Mizuki's signature) for his 1-week General Affairs trial run under Aoi's supervision.
 
 ## Running Gags, Nicknames & Inside Jokes
 - Hazama's grandfather packed his school bag with "city survival essentials" (including a bamboo-wrapped cinderblock-sized bento, a wooden training talisman, and a thermos of bitter mountain herb tea).
