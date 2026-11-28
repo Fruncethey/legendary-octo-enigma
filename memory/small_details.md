@@ -4,6 +4,7 @@
 - *(None yet)*
 
 ## Promises & Plans
+- **Tomorrow (Tuesday, April 9) — 7:55 AM:** Aoi promised to walk past Hazama's corner in Kichijoji-Minamicho so they can walk to school together (and keep him away from train ticket gates).
 - **Friday, April 12:** Turn in Hazama's Student Council Provisional Application (needs Ms. Mizuki's signature) for his 1-week General Affairs trial run under Aoi's supervision.
 
 ## Running Gags, Nicknames & Inside Jokes

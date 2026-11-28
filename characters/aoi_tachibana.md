@@ -8,5 +8,5 @@
   - Secretly panics when things go off-script; gets flustered easily by blunt honesty.
   - Has a soft spot for cute stationery and secretly eats melonpan behind the bike sheds when stressed.
 - **Role:** Freshman Representative at the Entrance Ceremony; aiming for Student Council.
-- **Dynamic with Hazama:** Constantly exasperated by his lack of city common sense, yet completely defenseless against his blunt sincerity—especially after he turned down the Karate Club to follow her orders and told her *"Plus, I like you. You're cool"* on the stairs.
-- **Current State:** Back in the Student Council Room with Hazama, glowing bright red while Reina teases them.
+- **Dynamic with Hazama:** Constantly exasperated by his lack of city common sense, yet completely defenseless against his blunt sincerity—and genuinely touched when he apologized for being a hassle and thanked her. Promised to walk past his corner at 7:55 AM tomorrow.
+- **Current State:** Walking home to her street two blocks from Hazama's house, smiling warmly.

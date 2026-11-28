@@ -702,3 +702,17 @@ Still glowing bright red, Aoi pointed stiffly at the nameplate. "T-there! That's
 She took one step back toward the corner leading to her own street, then hesitated for half a second, fidgeting with the strap of her satchel and looking down at the pavement.
 
 "Um... see you tomorrow morning, Sarunoboru-kun," Aoi murmured softly, a tiny, genuine smile slipping out despite her best efforts. "And... thanks for walking with me."
+
+"No. Thank you for walking me," Hazama said, looking down at her gently. "I'm... sorry if I was a hassle today. Truth is, I'm not used to living in a place like this. I really appreciate your help, Tachibana-san."
+
+Aoi's eyes softened immediately. All the flustered defenses melted away as she heard the quiet honesty underneath his usual bravado.
+
+A soft, genuine pink lingered on her cheeks as she shook her head. "You weren't a hassle, Sarunoboru-kun. Well... okay, maybe a *little* chaotic," she admitted, a quiet, warm laugh escaping her. "Moving somewhere completely new—especially Tokyo—is overwhelming for anyone. Besides... you did keep me from face-planting on Sakura-zaka this morning."
+
+She gripped her satchel strap with both hands and looked up at him with a bright, sincere smile.
+
+"If you ever get lost, or don't know how something works... you can just ask me, okay? We're neighbors in Class 1-B and in Kichijoji now anyway."
+
+Stepping back around the corner, she raised one hand in a small wave. "I'll walk past this corner at **7:55 tomorrow morning**—so don't go near any train ticket gates! Bye, Sarunoboru-kun!"
+
+With a final flutter of her chestnut ribbon, Aoi hurried down the sunlit lane toward her own street, leaving Hazama standing outside his front gate with a still-warm melonpan in hand.
