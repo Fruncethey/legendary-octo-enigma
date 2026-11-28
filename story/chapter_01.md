@@ -558,3 +558,9 @@ Renji nearly choked laughing, whipping out his phone to snap a quick picture of 
 A few seconds later, Mio let out a dreamy, satisfied sigh and held up her sketchbook—revealing an unexpectedly gorgeous, dramatic charcoal drawing of Hazama beneath the sakura tree, looking like a classical warrior holding Student Council cardboard.
 
 "Done!" Mio beamed, smudging a little more blue paint onto her wrist as she tucked the pencil back behind her ear. "Thank you so much... uh, what was your name again?"
+
+"Hazama Sarunoboru!" Hazama replied cheerfully.
+
+Mio smiled softly, jotting *Sarunoboru Hazama* neatly in the bottom corner of her sketch. "Sarunoboru-kun... thank you! If you ever feel like posing again—or trying out watercolor—the art room is on the fourth floor. You're always welcome!"
+
+Aoi tapped the final checkbox on her clipboard with a satisfied click of her rabbit pen. "Alright—just set the Art Club's two boxes and folding table right beside their easel, and our first delivery is officially finished!"
