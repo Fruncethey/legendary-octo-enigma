@@ -12,3 +12,4 @@
 - **9:25 AM:** Hazama's *"I'M FROM MY HOUSE!"* self-introduction cracks up Class 1-B; Ms. Mizuki dismisses homeroom early so freshmen can explore courtyard club booths.
 - **9:37 AM:** Hazama insists on joining the Student Council; Aoi brings him to the 3rd-floor Student Council Room, where they meet President **Reina Kisaragi**.
 - **9:43 AM:** Reina puts Hazama on a 1-week **Student Council trial run** as a General Affairs helper—supervised by Aoi.
+- **9:47 AM:** Hazama fills out his application (`Name: Hazam Sarunoboru`, `Class: uhhh 1-B?`, `Reason: Aoi Tachibana`), mortifying Aoi and delighting Reina.

@@ -420,3 +420,29 @@ On the desk, the crisp white **Student Council Provisional Application** had thr
 - **Reason for Applying:** `_____________________________________________`
 
 Aoi watched anxiously over his shoulder, chewing her bottom lip as she waited to see what he would write.
+
+Hazama picked up the ballpoint pen and filled out the three lines with utmost concentration:
+
+- **Name:** `Hazam Sarunoboru`
+- **Class:** `uhhh 1-B?`
+- **Reason for Applying:** `Aoi Tachibana`
+
+"Ok!" Hazama announced, setting the pen down with a satisfied nod.
+
+Aoi leaned over the desk to inspect the form. Her eyes moved down line by line.
+
+*Hazam Sarunoboru.* Her left eye twitched. *"Did you just forget the 'a' in your own name?!"*
+
+*uhhh 1-B?* *"Why is there an 'uhhh' and a question mark?!"*
+
+*Aoi Tachibana.*
+
+Dead silence. Aoi's entire face turned the exact color of a stop sign. Her soul practically floated out of her body.
+
+"Y-YOU CAN'T JUST WRITE MY NAME AS YOUR REASON FOR JOINING!!" Aoi shrieked, lunging for the paper—only for Reina to pluck it smoothly out of reach between two fingers before she could crumple it.
+
+Reina read the three lines slowly, her dark-violet eyes crinkling with pure, suppressed mirth as she laid the sheet carefully on her desk like a priceless artifact.
+
+"'Hazam Sarunoboru. Class: uhhh 1-B? Reason for applying: Aoi Tachibana,'" Reina read aloud in a calm, ceremonial tone, making Aoi bury her flaming face in both hands with a muffled groan. "Honestly, Tachibana-san... I'm tempted to frame this. Welcome to the trial run, 'Hazam'-kun."
+
+Reina glanced up at the wall clock—**9:47 AM**—and folded her hands again. "Now, since you two are officially on duty, I actually have a small first task if you have twenty minutes—or were you planning on heading straight home?"

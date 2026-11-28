@@ -14,6 +14,7 @@
 - Hazama introduced himself to Class 1-B by shouting **"I'M HAZAMA SARUNOBORU! I'M FROM MY HOUSE!"**, instantly cracking up the entire room.
 - Hazama heard "manage the student body" and dropped into a fighting stance, thinking the Student Council was a **fight club**.
 - Hazama calls Aoi **"Tachibana-san"** and decided to join the Student Council because she used "a lotta fancy words, so that's how you know it's cool."
+- **Hazama's Student Council Application (April 8):** `Name: Hazam Sarunoboru` (misspelled his own name), `Class: uhhh 1-B?`, `Reason for Applying: Aoi Tachibana`. Reina now teasingly calls him **"'Hazam'-kun"** and kept the form on her desk.
 
 ## Character Quirks, Preferences & Allergies
 - **Hazama:** Eats enormous portions; treats polite city gestures like martial arts etiquette; struggles with buttons on his tight gakuran collar; **homeschooled his entire life (has never been to a regular school before)**.
