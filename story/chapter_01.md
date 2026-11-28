@@ -108,3 +108,11 @@ Renji blinked once at *"whatever that is,"* then broke into a huge, delighted gr
 He slammed his own locker shut, hooked a thumb toward the covered walkway leading to the gymnasium, and winced as the last handful of straggling freshmen jogged past them.
 
 "Also, uh, we've got like two minutes before the teachers start glaring at stragglers. Hurry up and swap into your *uwabaki*—I'll wait up and walk over with you!"
+
+"Uh, wait... where do I go exactly?" Hazama asked, squinting down the empty hallway. "I heard about this gymnasium, but I have no idea where it is."
+
+Renji blinked, then let out a short, amused laugh. "Dude, you really have zero idea what's going on, huh? No worries—I got you! See that covered walkway right past the courtyard? Follow that straight down and you'll hit the big gym doors."
+
+He tapped the top of Hazama's open cubby labeled **18** with his knuckles, nodding toward the white *uwabaki* in Hazama's hand.
+
+"Just toss your outside shoes in there, slip those on, and stick with me. By the way..." Renji's eyes flicked curiously from Hazama's sturdy, dirt-scuffed outdoor shoes to the giant bamboo-wrapped rice ball. "Where'd you even transfer from? You've got serious mountain-hermit energy."
