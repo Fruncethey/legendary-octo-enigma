@@ -7,4 +7,4 @@
 - **Personality & Quirks:**
   - Dreamy, soft-spoken, and completely single-minded when she spots an interesting subject to draw.
   - Carries a pocket sketchbook everywhere and has zero hesitation asking strangers to "hold still" for anatomy studies.
-- **Dynamic with Hazama:** Immediately captivated by Hazama's mountain-forged physique and dramatic silhouette under the cherry blossoms; wants to sketch him for the Art Club poster.
+- **Dynamic with Hazama:** Captivated by his mountain-forged physique under the sakura blossoms; sketched him for the Art Club poster, then got completely flustered when he casually wiped sky-blue paint off her cheek with his thumb.

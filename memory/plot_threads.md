@@ -9,6 +9,7 @@
 ## Unresolved Misunderstandings & Tension
 - Aoi is mortified to be caught mid-fall by a muscular stranger who looks like he walked straight out of a mountain dojo and is eating a giant bamboo-wrapped rice ball.
 - Hazama keeps saying unintentionally romantic/direct things (*"You're my neighbor? That's good thing!"*, *"All I understood was 'Tachibana-san,' so that's all I need to hear!"*, *"Tachibana-san is giving me an order, and I have to listen to her"*) that leave Aoi completely flustered.
+- Hazama casually wiped sky-blue paint off Mio Hoshino's cheek with his thumb right in front of Aoi and Renji—leaving Mio blushing and Aoi visibly flustered/annoyed.
 
 ## Upcoming Events & Deadlines
 - **Friday, April 12:** Deadline to turn in Hazama's Student Council Provisional Application with Ms. Mizuki's signature.

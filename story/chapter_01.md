@@ -564,3 +564,21 @@ A few seconds later, Mio let out a dreamy, satisfied sigh and held up her sketch
 Mio smiled softly, jotting *Sarunoboru Hazama* neatly in the bottom corner of her sketch. "Sarunoboru-kun... thank you! If you ever feel like posing again—or trying out watercolor—the art room is on the fourth floor. You're always welcome!"
 
 Aoi tapped the final checkbox on her clipboard with a satisfied click of her rabbit pen. "Alright—just set the Art Club's two boxes and folding table right beside their easel, and our first delivery is officially finished!"
+
+Hazama set the Art Club's boxes and folding table neatly beside the easel. Then his eyes landed on the smudge of sky-blue paint on Mio's left cheek.
+
+Without a single second of hesitation, he walked right up to her, reached out, and gently rubbed his thumb across her cheek.
+
+"Ah! You have a little something," Hazama said helpfully.
+
+Mio froze on the spot. Her sketchbook dipped an inch in her hands as Hazama's warm, calloused thumb wiped the sky-blue paint smudge clean off her skin. Slowly, a bright pink blush bloomed all the way up to the tips of her ears.
+
+"U-uh—ah—th-thank you?!" Mio squeaked, clutching her sketchbook to her chest like a shield.
+
+Three feet behind them, Renji's jaw practically hit the pavement. He clapped both hands over his mouth, eyes bulging out of his skull as he stared at Hazama in sheer, speechless disbelief.
+
+And right beside him, the sharp *click* of Aoi's pastel-yellow rabbit pen cut through the air.
+
+Aoi's clipboard lowered an inch. Her cheeks flushed a sharp, indignant pink as she stared straight at Hazama.
+
+"S-Sarunoboru-kun!!" Aoi snapped, her voice rising half an octave. "You can't just walk up and touch someone's face out of nowhere like that! What were you thinking?!"
