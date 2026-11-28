@@ -668,3 +668,11 @@ Her cheeks flushed a faint pink as she realized the rest of it, handing the fold
 As they stepped under the arcade's bright glass roof—surrounded by the warm smell of freshly baked melonpan and sizzling croquettes—Aoi glanced sideways at his heavy canvas duffel bag.
 
 "Wait... didn't you only eat half of that giant rice ball earlier? Are you hungry?"
+
+"Oh... I am a little hungry," Hazama admitted.
+
+Aoi's gaze flicked automatically toward the glass display window of the **Sunroad Bakery** just ahead—lingering for half a second on a fresh tray of warm, golden-crusted **melonpan** steaming behind the glass—before she quickly cleared her throat.
+
+"W-well, I *did* rush out the door without eating much because of my speech," Aoi said, stepping toward the bakery counter and fishing a neat little coin purse out of her satchel.
+
+She glanced up at Hazama, her ears faintly pink. "Since you carried all those heavy boxes for me earlier... I can treat you to something small. Have you ever had city **melonpan** before? Or do you want a hot **beef croquette** from next door?"
