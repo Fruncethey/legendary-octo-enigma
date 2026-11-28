@@ -130,3 +130,15 @@ Before Hazama could even blink, Renji's eyes lit up with pure, unfiltered awe, a
 A stern-looking teacher in a rumpled gray suit with a clipboard rounded the corner of the *genkan*, glaring at them over his glasses. "Ceremony starts in sixty seconds! Get a move on!"
 
 Renji flinched. *"Crap, that's Mr. Kurosawa!"* he hissed under his breath, waving frantically at Hazama's feet. "Shoes, man, shoes! Put 'em on and let's bolt!"
+
+"Ok," Hazama said, slipping his feet into the white *uwabaki*. "So I run in the direction you told me to, right?"
+
+"Yeah, straight down the covered walkway—just follow me!" Renji called out, already jogging backward a few steps before spinning around. "And uh, try not to sprint at Mach 5 or Mr. Kurosawa's gonna have a heart attack!"
+
+They reached the wide double doors of the **Gymnasium** just as the Entrance Ceremony music began to swell. Inside, rows of folding chairs stretched across the polished wooden floor beneath a massive banner reading *Welcome, New First-Years*. Up on the stage, a row of teachers sat stiffly behind a podium—and off to the left wing of the stage, clutching a neat set of index cards, stood **Aoi Tachibana**, visibly taking a deep, steadying breath before her speech.
+
+Renji ducked low and slid into the last two empty folding chairs at the back of the **Class 1-B** row, patting the seat beside him for Hazama.
+
+From the side of the stage, Aoi's eyes flicked over the sea of freshmen—and landed squarely on Hazama's broad shoulders and medium-length black hair near the back row. Her eyes widened a fraction, and she shot him a tiny, sharp *don't-do-anything-weird* glare before the principal stepped up to the microphone.
+
+Renji leaned over, grinning behind his hand as the principal cleared his throat. *"Made it,"* he whispered. *"By the way... did you remember to put your outside shoes in your locker, or did you leave 'em on the floor back there?"*
