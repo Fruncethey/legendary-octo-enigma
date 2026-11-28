@@ -357,3 +357,11 @@ The Student Council Room was bright and orderly, lined with neatly labeled binde
 "Good morning, Tachibana-san," Reina said smoothly, her calm dark-violet eyes lifting from a clipboard—before landing squarely on Hazama's broad shoulders and strained *gakuran* collar.
 
 Reina's gaze lingered for a quiet beat. "And... who is this?"
+
+"Ah, hello. My name is Hazama Sarunoboru!" Hazama said politely.
+
+Aoi visibly exhaled in relief beside him—no yelling, no fighting stance. She stepped quickly toward the desk and placed her stack of papers neatly beside Reina's clipboard. "Excuse me, President—here are the first-year Entrance Ceremony attendance sheets. Um, Sarunoboru-kun is in Class 1-B with me."
+
+Reina accepted the sheets with a smooth nod, took a slow, unhurried sip from a porcelain cup of roasted green tea, and folded her hands over the desk. Her dark-violet eyes studied Hazama with quiet, unreadable amusement.
+
+"Sarunoboru-kun," Reina said evenly. "I doubt you climbed all the way up to the third floor just to watch Tachibana-san deliver attendance sheets. What brings you to the Student Council room on your very first morning?"
