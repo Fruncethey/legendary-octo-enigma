@@ -528,3 +528,17 @@ Aoi hid half her burning face behind the clipboard, clearing her throat sharply.
 Aoi checked a box on her clipboard with her rabbit pen, then pointed across the sunny courtyard toward a row of wooden easels and colorful paintings set up beneath the shade of a massive blooming cherry tree near the fountain.
 
 "Over there—the **Art Club booth** under the big sakura tree," Aoi said, still avoiding direct eye contact while her cheeks cooled down. "Once you drop off Goro-senpai's table, let's head straight over. Ready?"
+
+Hazama set the Karate Club's box and folding table neatly beside their booth. Daichi gave him a hearty thumbs-up (*"Catch ya later, brick wall!"*), and Hazama followed Aoi—with Renji trailing cheerfully behind—across the courtyard toward the shade of the giant blooming cherry tree by the fountain.
+
+At the **Art Club booth**, wooden easels displayed vivid watercolor landscapes beneath drifting pink petals. Behind the main table sat a soft-spoken girl in an oversized, paint-splattered canvas smock, with loose wavy brown hair, a wooden pencil tucked behind her ear, and a smudge of sky-blue paint on her left cheek.
+
+"Student Council delivery for the Art Club!" Aoi called out briskly, checking her clipboard.
+
+The girl looked up, blinking slowly. "Oh... thank you, Tachibana-san—"
+
+Her gaze shifted to Hazama standing beneath the cherry blossoms with two heavy boxes and a folding table balanced effortlessly against his shoulders.
+
+The girl froze. Her eyes went wide and dreamy. Slowly, she stood up, whipped a pocket sketchbook and charcoal pencil out of her smock, and pointed the pencil straight at him.
+
+"Whoa... incredible shoulder proportions," she whispered in pure artistic awe. "Wait—don't move! I'm **Mio Hoshino**. Can I please sketch you for our club poster?!"
