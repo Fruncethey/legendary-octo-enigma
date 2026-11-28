@@ -446,3 +446,17 @@ Reina read the three lines slowly, her dark-violet eyes crinkling with pure, sup
 "'Hazam Sarunoboru. Class: uhhh 1-B? Reason for applying: Aoi Tachibana,'" Reina read aloud in a calm, ceremonial tone, making Aoi bury her flaming face in both hands with a muffled groan. "Honestly, Tachibana-san... I'm tempted to frame this. Welcome to the trial run, 'Hazam'-kun."
 
 Reina glanced up at the wall clock—**9:47 AM**—and folded her hands again. "Now, since you two are officially on duty, I actually have a small first task if you have twenty minutes—or were you planning on heading straight home?"
+
+"Me? Oh, I can stay here all night," Hazama replied easily.
+
+Aoi peeked out from between her fingers, horrified. "Nobody is staying here all night! We have to go home before dark, Sarunoboru-kun!"
+
+Reina smiled serenely. "Good to know you have stamina, 'Hazam'-kun. Fortunately, this won't take until midnight."
+
+She gestured toward the corner of the room, where three tall, heavy cardboard boxes labeled **Club Recruitment Supplies & Folding Tables** sat stacked beside a pair of metal folding-table frames and a clipboard.
+
+"The Karate Club and the Art Club both requested extra folding tables and flyer bundles down in the courtyard," Reina explained smoothly. "Normally it takes four people and two trips—which is why I was going to have Tachibana-san round up volunteers. Though, looking at you..." Her dark-violet eyes glinted playfully. "...I suspect you might manage it a bit faster."
+
+Aoi eyed the heavy boxes, then glanced at Hazama's broad shoulders and let out a small, reluctant sigh as she picked up the clipboard.
+
+"I'll carry the checklist and lead the way," Aoi muttered, still slightly pink around the ears. "Just—please don't try to carry everything at once and throw your back out on day one, okay?"
