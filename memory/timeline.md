@@ -9,3 +9,4 @@
 - **8:43 AM:** Hazama loudly exclaims *"OH... I know her. I ran into her earlier!"* during Aoi's Freshman Representative speech.
 - **8:55 AM:** The Entrance Ceremony ends; Class 1-B is dismissed to their 2nd-floor homeroom.
 - **9:03 AM:** Aoi finds Hazama's shoes in the *genkan*, puts them in Locker #18, and leads Hazama and Renji to Class 1-B—where Hazama and Aoi discover they are **seat neighbors** in the back row by the window.
+- **9:25 AM:** Hazama's *"I'M FROM MY HOUSE!"* self-introduction cracks up Class 1-B; Ms. Mizuki dismisses homeroom early so freshmen can explore courtyard club booths.

@@ -257,3 +257,19 @@ Aoi stood up smoothly when it was her turn, her posture crisp and composed. "I'm
 Warm applause followed as she bowed and sat back down—shooting Hazama one last wide-eyed, *please-just-be-normal* glance from the corner of her eye.
 
 "And last but not least," Ms. Mizuki said, beaming toward the back corner by the window. "You're up!"
+
+"I'M HAZAMA SARUNOBORU! I'M FROM MY HOUSE! ..........AND I LOOK FORWARD TO A CLUB.... OR SOMETHING...." Hazama boomed, his voice echoing off the back chalkboard like he was shouting across a mountain valley.
+
+Dead silence hung over Class 1-B for two full seconds.
+
+Then Renji slammed his hand onto his desk and burst out laughing. *"Pffft—'from my house'! Oh man, I'm dying!"*
+
+Half the classroom broke into warm, startled laughter. Up at the lectern, Ms. Mizuki blinked, nearly choked on her coffee, and grinned broadly. "Well! Straight to the point! Welcome to Class 1-B, Sarunoboru-kun—glad you made it out of your house!"
+
+Beside Hazama, Aoi buried her face in both hands, her ears glowing bright crimson. *"Why did I even bother giving him a script..."* she groaned softly into her desk—though the faintest, reluctant twitch of a smile tugged at the corner of her mouth before she hid it.
+
+Ms. Mizuki tapped a neat stack of **Orientation Packets & Club Recruitment Flyers** on the lectern. "Alright, everyone! Since today's just the Entrance Ceremony, we're wrapping up early. Take a look at the club flyers—the courtyard booths will be open until noon if you want to check them out, or you're free to head home. Class dismissed!"
+
+As the stack of flyers reached the back row, Aoi lifted her head, slid Hazama's packet onto his desk, and eyed his broad shoulders skeptically.
+
+"A club, huh...?" she muttered, tapping her pastel-yellow rabbit pen against her chin. "Did you actually mean that, or did you only say it because I told you to?"
