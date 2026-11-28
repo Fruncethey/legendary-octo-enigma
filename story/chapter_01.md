@@ -243,3 +243,17 @@ She took a quick sip from her coffee mug and beamed across the room. "Since it's
 As the first student stood up at the front, Aoi clicked her pastel-yellow rabbit pen nervously and leaned slightly toward Hazama's desk without looking at him.
 
 *"Hey..."* she whispered under her breath. *"When it gets to our row... just say your name, your middle school, and something normal like 'looking forward to clubs,' okay? Do you actually have a plan?"*
+
+"Plan? Not really," Hazama whispered back.
+
+Aoi's shoulders slumped an inch. *"Of course you don't,"* she muttered, pressing her pen to her lips before whispering furiously: *"Just say, 'I'm Sarunoboru Hazama, I moved from the countryside, and I'm looking forward to making friends!'—keep it simple!"*
+
+Across the room, the introductions zipped down the middle row. Renji popped out of his chair with a grin—"I'm Renji Takahashi! Looking forward to the arcade and finding out who can beat me at fighting games!"—drawing a wave of laughter from the class and an amused *"Alright, arcade champ, sit down"* from Ms. Mizuki.
+
+Then the wave reached the window row, moving steadily toward the back.
+
+Aoi stood up smoothly when it was her turn, her posture crisp and composed. "I'm Aoi Tachibana, from Sakuramachi Junior High. I look forward to joining the Student Council and having a productive year with all of you."
+
+Warm applause followed as she bowed and sat back down—shooting Hazama one last wide-eyed, *please-just-be-normal* glance from the corner of her eye.
+
+"And last but not least," Ms. Mizuki said, beaming toward the back corner by the window. "You're up!"
