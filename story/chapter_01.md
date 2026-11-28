@@ -520,3 +520,11 @@ Daichi blinked once in stunned silence—then threw his head back and roared wit
 He stepped aside and tapped an open patch of pavement next to his booth. "Just set our box and table right here, and we'll settle that board-breaking challenge another time! Don't think I'm giving up on recruiting you, though, first-year!"
 
 Aoi hid half her burning face behind the clipboard, clearing her throat sharply. "J-just put their box down so we can finish the Art Club delivery, Sarunoboru-kun!"
+
+"Ok!" Hazama said, setting one of the heavy cardboard boxes neatly beside the Karate Club booth. "Where's next?"
+
+"Uh, one of the folding tables too, if you don't mind!" Daichi laughed, gesturing to the metal frame still tucked under Hazama's arm. "Then you're all good!"
+
+Aoi checked a box on her clipboard with her rabbit pen, then pointed across the sunny courtyard toward a row of wooden easels and colorful paintings set up beneath the shade of a massive blooming cherry tree near the fountain.
+
+"Over there—the **Art Club booth** under the big sakura tree," Aoi said, still avoiding direct eye contact while her cheeks cooled down. "Once you drop off Goro-senpai's table, let's head straight over. Ready?"
