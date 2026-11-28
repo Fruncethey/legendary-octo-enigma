@@ -1,12 +1,12 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 5 -> 6 (Leaving Class 1-B for Courtyard)
+- **Story Status:** Chapter 1 — Scene 5 (Class 1-B Homeroom, Doorway)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 9:32 AM
+- **Time of Day:** 9:33 AM
 - **Weather:** Crisp spring morning
 - **Location:** Class 1-B Homeroom (2nd Floor, East Wing, Sakuramachi High School)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (by his back-row window desk with his heavy duffel bag & club flyers)
-  - **Aoi Tachibana** (about to head out the door to the Student Council room with attendance sheets)
-  - **Renji Takahashi** (waving a club flyer, excited to drag Hazama to the courtyard booths)
-- **Immediate Situation:** Hazama confirmed he trained as a martial artist his whole life. Aoi was quietly impressed, mentioned the Karate, Judo, and Kendo clubs in the courtyard, and warned him not to break school property or challenge anyone to a duel while she goes to the Student Council room. Renji asked if Hazama is ready to head down to the courtyard booths.
+  - **Hazama Sarunoboru** (by his back-row desk, declaring he's joining the Student Council)
+  - **Aoi Tachibana** (frozen at the doorway, blushing furiously, holding attendance sheets)
+  - **Renji Takahashi** (laughing hysterically in the back row)
+- **Immediate Situation:** Hazama rejected the martial arts clubs and declared he's joining the Student Council because "Tachibana-san used a lotta fancy words." Aoi blushed hard, explained you need an application, teacher recommendation, and President interview—and just asked if Hazama is actually serious about coming with her to the Student Council room right now.

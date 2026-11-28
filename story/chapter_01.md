@@ -325,3 +325,19 @@ She tapped the **Club Recruitment Flyers** on Hazama's desk with the end of her 
 Glancing at her wristwatch, Aoi sighed and picked up her stack of ceremony attendance sheets. "I really have to get these to the Student Council room now. Try not to accidentally challenge anyone to a duel or break any school property on your first day, okay, Sarunoboru-kun?"
 
 Renji grinned, waving a club flyer in the air. "No promises! Come on, Hazama—let's go check out the courtyard booths! I *have* to see the Karate Club's faces when they get a load of you. You ready?"
+
+"No need. I'm gonna join that student council thing!" Hazama declared, nodding firmly to himself. "Sounds like so cool. Tachibana-san used a lotta fancy words, so that's how you know it's cool... obviously."
+
+At the classroom doorway, Aoi stopped dead in her tracks. Slowly, her face turned the exact shade of a ripe cherry.
+
+Renji nearly fell backward out of his chair howling with laughter. *"OH MAN! 'Fancy words = cool'! Tachibana, you've got yourself a new recruit!!"*
+
+"W-what kind of ridiculous logic is that?!" Aoi sputtered, spinning around and clutching her attendance sheets like a shield. "You can't join the Student Council just because I used *fancy words*! And besides—"
+
+She cleared her throat sharply, trying—and failing—to hide the bright red flush on her ears behind a strictly official tone.
+
+"You can't just *walk in* and join! You have to fill out a formal application, get a teacher's recommendation, and pass an interview with the **Student Council President**!"
+
+She paused, squinting at Hazama's completely earnest, unblinking face, and let out a tiny, helpless breath.
+
+"Wait... are you actually serious? You really want to come with me to the Student Council room right now?!"

@@ -13,6 +13,7 @@
 - Hazama accidentally said *"OH... I know her. I ran into her earlier!"* out loud in the quiet gym during Aoi's Freshman Representative speech.
 - Hazama introduced himself to Class 1-B by shouting **"I'M HAZAMA SARUNOBORU! I'M FROM MY HOUSE!"**, instantly cracking up the entire room.
 - Hazama heard "manage the student body" and dropped into a fighting stance, thinking the Student Council was a **fight club**.
+- Hazama calls Aoi **"Tachibana-san"** and decided to join the Student Council because she used "a lotta fancy words, so that's how you know it's cool."
 
 ## Character Quirks, Preferences & Allergies
 - **Hazama:** Eats enormous portions; treats polite city gestures like martial arts etiquette; struggles with buttons on his tight gakuran collar; **homeschooled his entire life (has never been to a regular school before)**.
