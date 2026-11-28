@@ -640,3 +640,15 @@ Flustered all over again, Aoi quickly set her clipboard neatly on Reina's desk. 
 Reina lowered her hand and smiled warmly at them both. "Wonderful work, you two. That's everything for today's duties, so you're free to head home. Just remember to get Ms. Mizuki's signature on your application by Friday, 'Hazam'-kun."
 
 Aoi nodded briskly, slinging her leather satchel over her shoulder and glancing sideways at Hazama. "Well... I'm heading down to the shoe lockers to go home. Are you walking toward Kichijoji Station too, Sarunoboru-kun?"
+
+"Uh......... yes?" Hazama said, scratching the back of his head. "I forgot what train I took to get here..."
+
+Reina let out another soft, amused chuckle behind her hand. "Good luck getting him home in one piece, Tachibana-san. See you tomorrow, 'Hazam'-kun."
+
+Aoi pinched the bridge of her nose and let out a long, weary sigh. "How on earth did you even make it to school this morning...?"
+
+"Come on," Aoi muttered, gesturing toward the door. "Down to the *genkan* first—and remember, your outdoor shoes are in **Locker 18** where *I* put them. Once we change, I'll walk with you toward Kichijoji Station so you don't end up in Saitama by accident."
+
+They headed down the stairs to the quiet *genkan*, swapped back into their outdoor shoes, and stepped out into the bright spring sunshine. Cherry blossom petals drifted lazily down Sakura-zaka as they walked past the iron school gates together.
+
+Aoi adjusted her satchel strap and glanced up at Hazama as they reached the bottom of the hill. "Wait—you *do* live in Kichijoji, right? Or did you actually take the Chuo Line from somewhere else this morning?"

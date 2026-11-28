@@ -1,12 +1,11 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 8 (Student Council Room, Dismissed for the Day)
+- **Story Status:** Chapter 1 — Scene 9 (Walking Home / Bottom of Sakura-zaka)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 10:18 AM
-- **Weather:** Crisp spring morning
-- **Location:** Student Council Room (3rd Floor, Main Building, Sakuramachi High School)
+- **Time of Day:** 10:25 AM
+- **Weather:** Crisp spring morning, bright sunshine, cherry petals drifting
+- **Location:** Bottom of Sakura-zaka, heading toward Kichijoji Station / Sunroad Shopping Arcade
 - **Characters Present:**
-  - **Hazama Sarunoboru** (standing in the Student Council Room after winking at Reina)
-  - **Aoi Tachibana** (satchel over her shoulder, ready to head down to the shoe lockers)
-  - **Reina Kisaragi** (2nd-year Student Council President, still amused behind her desk)
-- **Immediate Situation:** Hazama winked at Reina and bragged *"Even I can speak like a city man!"*, making Reina genuinely laugh. Reina dismissed them for the day (reminding Hazama about Ms. Mizuki's signature by Friday). Aoi slung her satchel on and asked Hazama if he's walking toward Kichijoji Station too.
+  - **Hazama Sarunoboru** (changed back into his dirt-scuffed outdoor shoes from Locker #18, carrying his heavy duffel bag)
+  - **Aoi Tachibana** (walking beside Hazama with her leather satchel)
+- **Immediate Situation:** Hazama admitted he forgot what train he took. Aoi sighed, made sure he got his shoes from Locker #18, and is walking him toward Kichijoji Station. At the bottom of the hill, she just asked if he actually lives in Kichijoji or took the Chuo Line from somewhere else.
