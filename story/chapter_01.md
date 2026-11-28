@@ -407,3 +407,16 @@ Reina took a serene sip of her roasted green tea and smiled innocently at Aoi. "
 Aoi looked like she wanted the floor to swallow her whole. Slowly, she turned back to Hazama, eyeing the ballpoint pen and the blank form in front of him with deep dread.
 
 "W-wait... Sarunoboru-kun, you *do* know how to fill out a basic form, right? Name, Class 1-B, and a *normal* sentence for 'reason for applying'?"
+
+"C'mon... I'm not stupid. I can figure this out," Hazama said, squinting down at the paper.
+
+Aoi flinched slightly, looking a little sheepish. "S-sorry... I didn't mean it like that," she mumbled, stepping back half a pace so he had room.
+
+Reina leaned back in her chair, cradling her warm teacup in both hands as she watched with quiet amusement.
+
+On the desk, the crisp white **Student Council Provisional Application** had three simple blank lines waiting for him:
+- **Name:** `_______________`
+- **Class:** `_______________`
+- **Reason for Applying:** `_____________________________________________`
+
+Aoi watched anxiously over his shoulder, chewing her bottom lip as she waited to see what he would write.
