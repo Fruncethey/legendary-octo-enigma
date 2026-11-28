@@ -1,11 +1,11 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 9 (Kichijoji-Minamicho Residential Street)
+- **Story Status:** Chapter 1 — Scene 9 (Outside Hazama's House, Kichijoji-Minamicho)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 10:39 AM
+- **Time of Day:** 10:44 AM
 - **Weather:** Crisp spring morning, sunny and calm
-- **Location:** Kichijoji-Minamicho residential street (walking toward Hazama's house, near Inokashira Park)
+- **Location:** Front Gate of Hazama's House (*Kichijoji-Minamicho 2-chome*, Tokyo)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (holding a warm, freshly baked melonpan Aoi bought for him)
-  - **Aoi Tachibana** (eating her own melonpan, smiling softly then getting shy)
-- **Immediate Situation:** Aoi bought two warm melonpan at Sunroad Bakery and gave one to Hazama. As they walk down the quiet street toward his house, she took a happy bite of hers and asked what he thinks of it.
+  - **Hazama Sarunoboru** (standing at his front gate, still holding his untouched warm melonpan)
+  - **Aoi Tachibana** (standing a step away on the corner, blushing furiously with a small genuine smile)
+- **Immediate Situation:** Hazama told Aoi *"You eat cute, like a squirrel,"* turning her beet-red. They arrived at Hazama's front gate (`猿登`), and Aoi shyly wished him *"See you tomorrow morning, Sarunoboru-kun. And... thanks for walking with me."*

@@ -688,3 +688,17 @@ She stepped up to the counter, paid neatly from her coin purse, and returned hol
 They walked out of the covered arcade onto the quiet, sunlit residential streets of **Kichijoji-Minamicho**, with the tall green trees of **Inokashira Park** rising just a few blocks ahead. Aoi took a small bite of her own melonpan—her rigid "honor student" posture melting for half a second into pure, quiet contentment before she realized he might be watching.
 
 Her ears turned pink again as she quickly swallowed and looked up at him. "S-so? Have you tried it yet? What do you think?"
+
+"Hm? Oh, not yet," Hazama said, blinking down at his melonpan. "I was looking at you. You eat cute, like a squirrel."
+
+Aoi nearly choked on her bite of bread. She coughed once behind her fist, and then her entire face turned **beet-red** from her chin all the way to her hairline.
+
+"C-C-CUTE?! *LIKE A SQUIRREL?!*" Aoi squeaked, raising her paper-wrapped melonpan to hide the lower half of her face while glaring up at him with wide, flustered eyes. "I—I do *not* eat like a squirrel! And stop staring at people while they eat—eat your own!!"
+
+Walking a little too fast for the last half-block, she turned the corner onto a quiet, sunlit lane—and stopped abruptly in front of a small two-story house with a fresh wooden nameplate beside the gate reading **Sarunoboru** (`猿登`).
+
+Still glowing bright red, Aoi pointed stiffly at the nameplate. "T-there! That's your house! We're officially even for the boxes, and—and don't forget to get Ms. Mizuki's signature on your Student Council form tomorrow!"
+
+She took one step back toward the corner leading to her own street, then hesitated for half a second, fidgeting with the strap of her satchel and looking down at the pavement.
+
+"Um... see you tomorrow morning, Sarunoboru-kun," Aoi murmured softly, a tiny, genuine smile slipping out despite her best efforts. "And... thanks for walking with me."
