@@ -15,3 +15,5 @@
 - **9:47 AM:** Hazama fills out his application (`Name: Hazam Sarunoboru`, `Class: uhhh 1-B?`, `Reason: Aoi Tachibana`), mortifying Aoi and delighting Reina.
 - **9:55 AM:** Hazama effortlessly carries 3 heavy boxes and 2 folding tables at once down to the courtyard, drawing stares from everyone—including the Karate Club Captain.
 - **10:03 AM:** After dropping off the Karate Club's supplies, Hazama, Aoi, and Renji reach the Art Club booth, where **Mio Hoshino** asks to sketch Hazama for the club poster.
+- **10:08 AM:** Hazama casually wipes blue paint off Mio's cheek with his thumb, leaving Mio blushing and Aoi flustered.
+- **10:15 AM:** Choosing to stay with Aoi on the Student Council, Hazama tells her *"Plus, I like you. You're cool"* on the stairs, making her nearly trip before they report back to Reina.

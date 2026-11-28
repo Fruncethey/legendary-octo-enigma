@@ -612,3 +612,17 @@ Aoi walked half a step ahead, hugging her clipboard to her chest. After a few qu
 She looked back down at the steps for a beat, her chestnut ribbon swaying.
 
 "And... you really don't have to force yourself to do Student Council work just because I used fancy words, you know. If you actually want to join the Karate Club or something, I won't stop you."
+
+"Nah," Hazama said easily. "Student Council work is pretty fun, and I got to meet a lotta people. Plus, I like you. You're cool."
+
+Aoi's foot missed the next step by half an inch. She caught herself on the wooden handrail and froze completely on the stairwell landing.
+
+Slowly, her ears turned a glowing, unmistakable crimson. She turned halfway back toward him, clutching the clipboard so tightly her knuckles went white.
+
+"Y-y-you can't just say *'I like you'* out of nowhere on the stairs!!" Aoi squeaked, her voice cracking slightly before she rushed on in a flustered tumble: "I—I know you just mean as a classmate—or a—a supervisor—or whatever! Just don't say things like that with a completely straight face!!"
+
+She spun back around and marched up the final three steps, muttering furiously under her breath—*"Stupid mountain guy... zero filter at all..."*—though a tiny, helpless smile tugged at the corner of her lips before she pushed open the **Student Council Room** door.
+
+Inside, **Reina Kisaragi** looked up from her desk. She took one glance at Aoi's glowing red face and Hazama's completely calm, cheerful expression, and a slow, knowing smile curved her lips.
+
+"My... that was fast," Reina purred softly, resting her chin in her palm. "Did the boxes put up a fight, or did 'Hazam'-kun say something else?"
