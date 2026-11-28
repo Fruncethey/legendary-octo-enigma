@@ -494,3 +494,13 @@ Renji slid up beside Hazama, grinning from ear to ear. *"Told you, man! Five sec
 Aoi narrowed her eyes slightly at Daichi. "Goro-senpai, he's already on a Student Council trial run."
 
 "Hey, 'trial run' means he's still a free agent!" Daichi laughed, folding his arms over his *gi*. "What do you say, kid? Wanna drop those off and try breaking a board or two at our booth?"
+
+"OH!!! You guys are martial artists!" Hazama exclaimed, his eyes lighting up as he pointed straight at the crisp white *gi*. "How cool!"
+
+Daichi beamed, puffing out his chest proudly. "You know it! Sakuramachi Karate—three-time district finalists! Wait, you practice too? What style?!"
+
+Beside them, Aoi's left eye twitched as she watched Hazama's attention get completely hooked by the uniform. She cleared her throat loudly and tapped her pen against the clipboard. "Ahem! Sarunoboru-kun, we still have the **Art Club's** table and two boxes to deliver on the far side of the courtyard before you get distracted—"
+
+"Aw, come on, Tachibana, just one quick board-break won't hurt!" Renji chimed in eagerly, grinning from ear to ear. "Look at his arms—I gotta see this!"
+
+Daichi laughed and snatched a thick pine breaking board off the booth table, holding it up with a challenging grin. "Tell you what, first-year—once you set our table and box down right there, give this board a shot! Let's see what you've got!"
