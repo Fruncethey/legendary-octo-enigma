@@ -1,13 +1,13 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 7 (School Courtyard / Club Recruitment Booths)
+- **Story Status:** Chapter 1 — Scene 7 (School Courtyard / Karate Club Booth)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 9:55 AM
-- **Weather:** Crisp spring morning, cherry blossom petals drifting across the courtyard
-- **Location:** Sakuramachi High School Courtyard (near the Karate Club & Art Club recruitment booths)
+- **Time of Day:** 9:57 AM
+- **Weather:** Crisp spring morning, cherry blossoms drifting
+- **Location:** Sakuramachi High School Courtyard (Karate Club Booth)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (effortlessly carrying all 3 heavy boxes and 2 metal folding tables at once)
-  - **Aoi Tachibana** (walking beside Hazama with the Student Council clipboard)
-  - **Renji Takahashi** (waving from across the courtyard)
-  - **Karate Club Captain** (spiky-haired upperclassman in a white *karate gi*, grinning at Hazama)
-- **Immediate Situation:** Hazama lifted everything at once without breaking a sweat, leaving Reina and Aoi stunned. Now out in the courtyard, half the freshmen are staring, Renji is waving, and the Karate Club Captain just walked over asking Aoi: *"Who's the human forklift?!"*
+  - **Hazama Sarunoboru** (still holding the 3 supply boxes & 2 folding tables)
+  - **Aoi Tachibana** (with clipboard, glaring slightly at Daichi for trying to poach Hazama)
+  - **Renji Takahashi** (grinning beside Hazama)
+  - **Daichi Goro** (Karate Club Captain, 2nd/3rd year in white *gi*)
+- **Immediate Situation:** Daichi laughed at Hazama's "what's a forklift?" line, tried to recruit him for the Karate Club, and asked if Hazama wants to drop the supplies off and try breaking a board or two at their booth.

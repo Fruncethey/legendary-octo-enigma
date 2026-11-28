@@ -480,3 +480,17 @@ From across the square, Renji spotted them and waved both arms wildly. *"YO, HAZ
 Before Renji could jog over, a loud, booming voice cut through the chatter from the **Karate Club booth**—where a banner reading *Sakuramachi Karate — Test Your Spirit!* hung over a stack of wooden breaking boards.
 
 A muscular, spiky-haired upperclassman in a crisp white *karate gi* strode over with a huge, competitive grin. "Hey, Tachibana—thanks for the delivery! Wait... who's the human forklift?!"
+
+Hazama looked around the courtyard, blinking. "Where's the human forklift? What's a forklift?"
+
+The Karate Club Captain—**Daichi Goro**—threw his head back and laughed heartily, slapping his own knee. "HAHAHA! You're funny, kid! I'm talking about *you*! Carrying three supply crates and two metal tables like they're lunchboxes!"
+
+Aoi stepped smoothly between them, clicking her rabbit pen and checking her clipboard. "He's our new Student Council General Affairs helper, Goro-senpai. Where would you like your table and supply box?"
+
+"Right over by our banner!" Daichi said, pointing a thick thumb toward the Karate Club booth—before leaning in toward Hazama with a huge, competitive grin. "Hey, forget Student Council paperwork, first-year! With shoulders like yours, you belong in the **Karate Club**! We've got full-contact sparring, board-breaking, and a shot at the Prefecture Tournament!"
+
+Renji slid up beside Hazama, grinning from ear to ear. *"Told you, man! Five seconds in the courtyard and the Karate Captain's already trying to recruit you!"*
+
+Aoi narrowed her eyes slightly at Daichi. "Goro-senpai, he's already on a Student Council trial run."
+
+"Hey, 'trial run' means he's still a free agent!" Daichi laughed, folding his arms over his *gi*. "What do you say, kid? Wanna drop those off and try breaking a board or two at our booth?"

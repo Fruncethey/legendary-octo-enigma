@@ -4,6 +4,7 @@
 - **Fish Out of Water (City Life):** Hazama's first day in Tokyo and at Sakuramachi High School—figuring out trains, classrooms, clubs, and normal teenage socializing without accidentally breaking something or offending everyone.
 - **First Impression at the Gate & Seat Neighbors:** Hazama's chaotic rescue of Aoi Tachibana, followed by discovering they are seat neighbors in Class 1-B.
 - **The Student Council Recruit:** Hazama declared he wants to join the **Student Council** because Aoi used "fancy words." President Reina Kisaragi put him on a **one-week trial run** as a General Affairs helper—supervised by Aoi!
+- **Club Recruitment Tug-of-War:** Karate Club Captain **Daichi Goro** spotted Hazama carrying 3 boxes & 2 tables in one trip and immediately tried to poach him from the Student Council.
 
 ## Unresolved Misunderstandings & Tension
 - Aoi is mortified to be caught mid-fall by a muscular stranger who looks like he walked straight out of a mountain dojo and is eating a giant bamboo-wrapped rice ball.
