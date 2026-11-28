@@ -1,11 +1,11 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 1 (Ongoing)
+- **Story Status:** Chapter 1 — Scene 2 (Genkan / Class Roster Board)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 8:21 AM
-- **Weather:** Crisp spring morning, light breeze, cherry blossoms drifting everywhere
-- **Location:** Sakura-zaka, right at the Main Gate of Sakuramachi High School
+- **Time of Day:** 8:23 AM
+- **Weather:** Crisp spring morning (inside the covered *genkan* entrance now)
+- **Location:** Main Building Entrance (*Genkan*) & Class Roster Bulletin Boards, Sakuramachi High School
 - **Characters Present:**
-  - **Hazama Sarunoboru** (still has his half-eaten giant onigiri and heavy canvas duffel bag)
-  - **Aoi Tachibana** (walking briskly toward the main gate, holding pamphlets and satchel)
-- **Immediate Situation:** They've exchanged names ("Sarunoboru Hazama" and "Aoi Tachibana"). Aoi is rushing to lead him to the class roster board / shoe lockers on her way to the gym, and just asked if he remembered to bring indoor shoes (*uwabaki*) in his giant duffel bag.
+  - **Hazama Sarunoboru** (holding his white *uwabaki*, half-eaten onigiri, and heavy duffel bag)
+  - **Aoi Tachibana** (standing by the Class 1-B roster board, holding pamphlets and satchel, staring at Hazama in disbelief)
+- **Immediate Situation:** Aoi checked the freshman class rosters for Hazama and just discovered they are both in **Class 1-B**.

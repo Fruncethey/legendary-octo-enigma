@@ -66,3 +66,15 @@ She pressed two fingers to her temple, exhaled sharply, and then straightened he
 She turned briskly toward the open school gates, balancing the pamphlets in one arm while gripping her satchel strap with the other, then glanced back over her shoulder at him.
 
 "Wait—you *do* have indoor shoes in that giant bag, right?"
+
+"Indoor shoes? I dunno," Hazama said, reaching into his heavy canvas duffel and pulling out a pair of pristine white *uwabaki*—alongside the corner of a suspiciously heavy-looking wooden talisman that clacked against his bag. "You talking bout these?"
+
+Aoi let out a long, relieved breath. "Oh, thank goodness. Yes, those! At least *someone* in your house knows how city schools work."
+
+She picked up her pace, leading him through the wide iron gates of Sakuramachi High and across the paved courtyard toward the main building's entrance (*genkan*). A crowd of nervous, chattering first-years was gathered around a row of tall wooden bulletin boards plastered with crisp white class rosters.
+
+"There," Aoi said, nudging her way lightly to the edge of the crowd and running a neat finger down the printed lists while still balancing her pamphlets. "Let's see... *Sa... Sa... Sarunoboru...* Wait."
+
+Her finger stopped dead on the **Class 1-B** sheet. She blinked once, leaned closer to double-check the kanji, and then slowly turned her head to stare up at Hazama in sheer disbelief.
+
+"You're... in **1-B**?" she said, her voice rising half an octave. "That's *my* class. We're in the exact same homeroom?!"
