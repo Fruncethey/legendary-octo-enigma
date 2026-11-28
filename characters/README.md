@@ -2,6 +2,5 @@
 
 | Character | Role / Class | Club / Activity | Dynamic with Protagonist | Dossier |
 | :--- | :--- | :--- | :--- | :--- |
-| *Protagonist* | TBD | TBD | — | [protagonist.md](./protagonist.md) |
-
-*(New characters will be added here and given their own dossier in `characters/<name>.md` as they enter the story.)*
+| **Hazama Sarunoboru** | 1st Year, Class 1-B | Undecided | Protagonist | [protagonist.md](./protagonist.md) |
+| **Aoi Tachibana** | 1st Year, Class 1-B | Aspiring Student Council | Sharp-tongued honor student; collided at the school gate | [aoi_tachibana.md](./aoi_tachibana.md) |

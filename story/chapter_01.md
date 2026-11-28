@@ -1,0 +1,46 @@
+# Chapter 1: The Mountain Boy & The Cherry Blossom Gate
+
+**Monday, April 8 — 8:18 AM | Sakura-zaka (Outside Sakuramachi High School, Tokyo)**
+
+Tokyo, apparently, had rules about *everything*.
+
+Hazama Sarunoboru had learned three of them since 7:30 this morning:
+1. You are *not* supposed to vault over the little glowing metal gates at Kichijoji Station, even if they snap shut like iron bear traps when you don't tap a plastic card.
+2. People on sidewalks do not appreciate it when you shout *"Excuse me, passing through!"* like you're hauling timber down a mountain trail.
+3. A standard high school *gakuran* uniform is clearly not designed for someone who spent fifteen years chopping firewood, wrestling river boulders, and doing one-armed handstands under freezing waterfalls. Every time Hazama took a deep breath, the top brass button near his collar strained for dear life.
+
+Still, as he trudged up the cherry-blossom-lined slope toward **Sakuramachi High School**, Hazama was determined to fit in. His grandfather's parting words echoed in his head: *"In the city, Hazama, the weak are everywhere—and the pavement is unforgiving. Keep your center low, your eyes sharp, and eat your rice."*
+
+Following that third rule faithfully, Hazama took a massive bite out of a fist-sized grilled miso onigiri wrapped in bamboo leaf, slung his heavy canvas duffel bag over one shoulder, and squinted at the towering iron school gates ahead.
+
+Students in crisp dark uniforms were streaming past in neat, chattering clusters beneath drifting pink petals. Nobody was doing warm-up squats. Nobody was carrying a wooden staff. *Weird,* Hazama thought. *City people must train in secret.*
+
+Then—*"Watch out—!"*
+
+A sharp, panicked voice cut through the morning chatter.
+
+A girl in a navy sailor-collar blazer and a crimson ribbon had caught the toe of her loafer on an uneven paving stone halfway up the slope. She pitched forward, arms flailing, sending a towering stack of glossy white Entrance Ceremony pamphlets exploding into the air like startled pigeons.
+
+Hazama didn't even think. Fifteen years of mountain reflexes kicked in before his brain caught up.
+
+In a blur of motion, his duffel bag dropped cleanly to his heel, his left hand shot out and caught the girl squarely around the waist—stopping her face-first collision with the pavement an inch from disaster—while his right forearm swept upward in a smooth, impossible arc, catching **all fifty-something pamphlets** in a neat, unbroken stack against his sleeve.
+
+Not a single paper touched the ground.
+
+Silence fell over the nearest handful of freshmen. A cherry blossom petal drifted lazily between Hazama and the girl.
+
+She blinked up at him—chestnut-brown hair tied in a neat half-up ribbon, wide amber-brown eyes, face rapidly turning the exact shade of her crimson ribbon.
+
+"U-uh..." she stammered, realizing she was currently suspended at a forty-five-degree angle in the arm of a broad-shouldered, black-haired boy who smelled faintly of woodsmoke and grilled miso.
+
+Hazama blinked down at her, chewed once, swallowed his bite of onigiri, and nodded with dead-serious warrior gravity.
+
+"Your footwork was sloppy," he announced loudly, setting her upright with effortless strength and holding out the pristine stack of pamphlets—and his half-eaten giant rice ball in the other hand. "If the ground is uneven, you gotta shift your weight to your heels. Are you injured, comrade?"
+
+The girl stared at him, her eye twitching as a few nearby students stifled laughs.
+
+"C-comrade?!" she hissed, snatching her pamphlets back and furiously smoothing down her blazer. "First of all, I'm *not* your comrade! Second of all, my footwork isn't sloppy, the pavement is uneven! Third—why are you wearing your uniform like it's about to explode, and *what* is that smell?!"
+
+She pointed an accusing finger at the bamboo-wrapped rice ball in his hand, then glanced frantically at her wristwatch.
+
+"Oh no—8:19! I'm supposed to be backstage for the Freshman Representative speech in four minutes!" She glared back up at Hazama, visibly torn between yelling at him more and sprinting for the gym.
