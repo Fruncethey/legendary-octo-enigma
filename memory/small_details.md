@@ -15,6 +15,7 @@
 - Hazama heard "manage the student body" and dropped into a fighting stance, thinking the Student Council was a **fight club**.
 - Hazama calls Aoi **"Tachibana-san"** and decided to join the Student Council because she used "a lotta fancy words, so that's how you know it's cool."
 - **Hazama's Student Council Application (April 8):** `Name: Hazam Sarunoboru` (misspelled his own name), `Class: uhhh 1-B?`, `Reason for Applying: Aoi Tachibana`. Reina now teasingly calls him **"'Hazam'-kun"** and kept the form on her desk.
+- **Mio's Charcoal Sketch & Renji's Photo:** Mio Hoshino sketched Hazama posing like a statue under the sakura tree holding 2 cardboard boxes & a folding table for the Art Club poster; Renji snapped a photo of it on his phone.
 
 ## Character Quirks, Preferences & Allergies
 - **Hazama:** Eats enormous portions; treats polite city gestures like martial arts etiquette; struggles with buttons on his tight gakuran collar; **homeschooled his entire life (has never been to a regular school before)**.

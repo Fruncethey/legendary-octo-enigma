@@ -542,3 +542,19 @@ Her gaze shifted to Hazama standing beneath the cherry blossoms with two heavy b
 The girl froze. Her eyes went wide and dreamy. Slowly, she stood up, whipped a pocket sketchbook and charcoal pencil out of her smock, and pointed the pencil straight at him.
 
 "Whoa... incredible shoulder proportions," she whispered in pure artistic awe. "Wait—don't move! I'm **Mio Hoshino**. Can I please sketch you for our club poster?!"
+
+"Me? Ok!" Hazama said, freezing right where he stood with the two heavy boxes and metal folding table still hoisted across his shoulders.
+
+Mio's eyes sparkled with pure delight. *"Really?! Stay right there—don't move a muscle!"*
+
+Her charcoal pencil immediately flew across the sketchbook page in rapid, practiced strokes—*scritch-scritch-scritch*—while cherry blossom petals drifted lazily past Hazama's shoulders.
+
+Aoi blinked at Hazama standing like an obedient stone statue under a stack of cardboard boxes. "You know you can put the boxes down first, right, Sarunoboru-kun?"
+
+"N-no!" Mio gasped, waving her pencil frantically. "The forearm tension is essential to the composition! Just twenty more seconds, please!"
+
+Renji nearly choked laughing, whipping out his phone to snap a quick picture of Hazama posing heroically with the delivery boxes. *"Oh, this is going straight in my hall of fame!"*
+
+A few seconds later, Mio let out a dreamy, satisfied sigh and held up her sketchbook—revealing an unexpectedly gorgeous, dramatic charcoal drawing of Hazama beneath the sakura tree, looking like a classical warrior holding Student Council cardboard.
+
+"Done!" Mio beamed, smudging a little more blue paint onto her wrist as she tucked the pencil back behind her ear. "Thank you so much... uh, what was your name again?"
