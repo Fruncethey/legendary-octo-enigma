@@ -6,6 +6,7 @@
 
 ## Unresolved Misunderstandings & Tension
 - Aoi is mortified to be caught mid-fall by a muscular stranger who looks like he walked straight out of a mountain dojo and is eating a giant bamboo-wrapped rice ball.
+- Hazama left his outdoor shoes sitting on the *genkan* floor in front of Locker #18 while Mr. Kurosawa was patrolling.
 
 ## Upcoming Events & Deadlines
 - **8:30 AM Today:** Entrance Ceremony (Aoi has to give the Freshman Representative speech).

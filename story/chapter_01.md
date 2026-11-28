@@ -142,3 +142,15 @@ Renji ducked low and slid into the last two empty folding chairs at the back of 
 From the side of the stage, Aoi's eyes flicked over the sea of freshmen—and landed squarely on Hazama's broad shoulders and medium-length black hair near the back row. Her eyes widened a fraction, and she shot him a tiny, sharp *don't-do-anything-weird* glare before the principal stepped up to the microphone.
 
 Renji leaned over, grinning behind his hand as the principal cleared his throat. *"Made it,"* he whispered. *"By the way... did you remember to put your outside shoes in your locker, or did you leave 'em on the floor back there?"*
+
+"Oh, I just left them on the floor," Hazama whispered back.
+
+Renji's shoulders shook violently as he slapped both hands over his mouth to muffle a wheezing laugh. *"Dude... Mr. Kurosawa is gonna eat those alive,"* he whispered through his fingers, wiping a tear from his eye. *"Eh, whatever—we'll go rescue 'em right after this."*
+
+Up at the podium, the principal finally wrapped up his long-winded welcome address. A vice-principal stepped forward and tapped the microphone.
+
+"And now, a word from our Incoming Freshman Representative—Class 1-B's **Aoi Tachibana**!"
+
+Polite applause rippled across the gymnasium. Aoi walked briskly up to the podium, her back straight, her crimson ribbon neat, and her index cards held firmly in both hands. Just before she spoke, her eyes flicked down to the back row of Class 1-B—catching Hazama's eye for a split second—before she cleared her throat.
+
+"Good morning, Principal, teachers, and fellow first-years," Aoi began, her voice clear and ringing nicely through the speakers. "As we step into a new chapter at Sakuramachi High..."
