@@ -1,11 +1,11 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 1 (Opening)
+- **Story Status:** Chapter 1 — Scene 1 (Ongoing)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 8:18 AM
+- **Time of Day:** 8:20 AM
 - **Weather:** Crisp spring morning, light breeze, cherry blossoms drifting everywhere
 - **Location:** Sakura-zaka (just outside the Main Gate of Sakuramachi High School, Kichijoji, Tokyo)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (wearing a slightly tight dark-navy gakuran, carrying a heavy canvas duffel bag packed by his grandfather, holding a massive fist-sized grilled miso onigiri wrapped in bamboo leaf)
-  - **Aoi Tachibana** (wearing an immaculate navy sailor blazer with crimson ribbon, carrying a leather satchel and a tall stack of Entrance Ceremony pamphlets)
-- **Immediate Situation:** Hazama has just caught Aoi (and every single falling pamphlet) mid-stumble after she tripped on a loose paving stone while hurrying up the hill—leaving him holding her by the waist with one arm and balancing fifty pamphlets on his other forearm while chewing on a giant mountain onigiri.
+  - **Hazama Sarunoboru** (holding his half-eaten giant grilled miso onigiri, heavy canvas duffel bag at his side)
+  - **Aoi Tachibana** (clutching her stack of Entrance Ceremony pamphlets, visibly stressed about being late for her speech)
+- **Immediate Situation:** Hazama asked where he's supposed to go. Aoi stopped mid-retreat, noticed his first-year pin, and asked what class he's in and what his name is.

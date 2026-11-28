@@ -44,3 +44,13 @@ The girl stared at him, her eye twitching as a few nearby students stifled laugh
 She pointed an accusing finger at the bamboo-wrapped rice ball in his hand, then glanced frantically at her wristwatch.
 
 "Oh no—8:19! I'm supposed to be backstage for the Freshman Representative speech in four minutes!" She glared back up at Hazama, visibly torn between yelling at him more and sprinting for the gym.
+
+"Huh. City people are weird," Hazama muttered, looking around the cherry-blossom-lined slope with a blank expression. "Where was I supposed to go again..??"
+
+Aoi had already taken two hurried steps toward the iron gates when his words registered. She froze, slowly pivoted back around on her heel, and stared at him as if he had just spoken to her in ancient Martian.
+
+"Excuse me?!" she squeaked, clutching the stack of pamphlets tighter to her chest. "You—you're the one standing in the middle of the slope holding a cinderblock-sized rice ball, and *I'm* the weird one?!"
+
+She let out a sharp, stressed breath, glancing down at her wristwatch again before her gaze flicked over his strained *gakuran* collar and the shiny new first-year pin on his lapel. Despite her irritation, her shoulders dropped a fraction—clearly, she couldn't just leave a completely lost freshman wandering around outside on Entrance Ceremony morning, especially not after he'd saved her face from meeting the pavement.
+
+"Wait—don't tell me you don't even know where the shoe lockers or the gymnasium are," Aoi said, squinting up at him suspiciously. "What class are you in, anyway? And what's your name?"
