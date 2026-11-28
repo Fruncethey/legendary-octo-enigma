@@ -594,3 +594,21 @@ Renji lowered his hands from his mouth and leaned back against the cherry tree t
 A warm spring breeze swept through the courtyard, sending a fresh flurry of cherry blossom petals drifting down over the booth. Aoi checked her wristwatch—**10:10 AM**—and tucked her clipboard under her arm.
 
 "Well, our deliveries are officially finished," Aoi said, glancing between Hazama and Renji. "I have to go report back to President Kisaragi—are you coming back up with me, Sarunoboru-kun, or are you going to look around the booths with Takahashi-kun?"
+
+"Hmmmmm... I'll go with you!" Hazama decided.
+
+Aoi's cheeks warmed a faint shade of pink again, and she nodded briskly. "O-okay. Let's go, then."
+
+Renji flashed Hazama an exaggerated, knowing wink as he backed away toward the arcade-game club booth. *"Catch ya later, bodyguard! Don't forget we're locker neighbors—I'm dragging you to the Kichijoji arcade one of these days!"*
+
+"Bye, Sarunoboru-kun!" Mio called softly from behind her easel, waving with a paint-stained hand. "Don't forget the fourth-floor art room!"
+
+Leaving the noisy courtyard behind, Hazama and Aoi headed back inside and climbed the quiet East Wing stairwell toward the third floor. Sunlight slanted through the tall staircase windows, catching drifting dust motes in the calm between bells.
+
+Aoi walked half a step ahead, hugging her clipboard to her chest. After a few quiet steps, she slowed down slightly and glanced back at him over her shoulder—her voice noticeably softer than it had been all morning.
+
+"Hey... Sarunoboru-kun. Thanks for helping with all those boxes," Aoi said quietly. "Honestly, I thought I'd be stuck hauling them until noon."
+
+She looked back down at the steps for a beat, her chestnut ribbon swaying.
+
+"And... you really don't have to force yourself to do Student Council work just because I used fancy words, you know. If you actually want to join the Karate Club or something, I won't stop you."
