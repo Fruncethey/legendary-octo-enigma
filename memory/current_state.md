@@ -1,12 +1,12 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 5 (Class 1-B Homeroom, Post-Dismissal)
+- **Story Status:** Chapter 1 — Scene 5 -> 6 (Leaving Class 1-B for Courtyard)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 9:30 AM
+- **Time of Day:** 9:32 AM
 - **Weather:** Crisp spring morning
 - **Location:** Class 1-B Homeroom (2nd Floor, East Wing, Sakuramachi High School)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (in a fighting stance between the back-row desks)
-  - **Aoi Tachibana** (exasperated, blushing slightly, staring at his sharp stance)
-  - **Renji Takahashi** (doubled over laughing)
-- **Immediate Situation:** Hazama heard "student body" and got into a fighting stance, asking if the Student Council is a fight club. Renji is dying laughing, Aoi yelled that it's not a fight club, and then noticed how sharp his stance is—asking if he's actually a martial artist.
+  - **Hazama Sarunoboru** (by his back-row window desk with his heavy duffel bag & club flyers)
+  - **Aoi Tachibana** (about to head out the door to the Student Council room with attendance sheets)
+  - **Renji Takahashi** (waving a club flyer, excited to drag Hazama to the courtyard booths)
+- **Immediate Situation:** Hazama confirmed he trained as a martial artist his whole life. Aoi was quietly impressed, mentioned the Karate, Judo, and Kendo clubs in the courtyard, and warned him not to break school property or challenge anyone to a duel while she goes to the Student Council room. Renji asked if Hazama is ready to head down to the courtyard booths.

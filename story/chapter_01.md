@@ -311,3 +311,17 @@ Aoi stared at Hazama's dead-serious martial arts stance—annoyingly balanced, s
 She dropped her hand, her gaze lingering for half a second on the effortless precision of his stance despite herself.
 
 "...Wait. Why *is* your stance so sharp, anyway? Are you actually some kind of martial artist, Sarunoboru-kun?"
+
+"Me? Yes! I trained my whole life," Hazama said proudly.
+
+Renji's eyes practically turned into stars. *"NO WAY! A real-life mountain martial artist?!"* he gasped, grabbing the back of the chair like he was witnessing a miracle. "That's why you look like you can snap a telephone pole in half! Dude, you're basically a shonen protagonist!"
+
+Aoi blinked, slowly connecting the dots from this morning on Sakura-zaka—the impossible reflexes, catching her mid-fall with one arm, and snagging fifty airborne pamphlets without dropping a single sheet.
+
+"...Oh," Aoi murmured, the sharp edge in her voice softening into a flicker of genuine, impressed respect. "That... actually explains a lot."
+
+She tapped the **Club Recruitment Flyers** on Hazama's desk with the end of her rabbit pen. "Well, if you've trained your whole life, Sakuramachi High *does* have a Karate Club, a Judo Club, and a Kendo Club. They all have booths set up in the courtyard right now."
+
+Glancing at her wristwatch, Aoi sighed and picked up her stack of ceremony attendance sheets. "I really have to get these to the Student Council room now. Try not to accidentally challenge anyone to a duel or break any school property on your first day, okay, Sarunoboru-kun?"
+
+Renji grinned, waving a club flyer in the air. "No promises! Come on, Hazama—let's go check out the courtyard booths! I *have* to see the Karate Club's faces when they get a load of you. You ready?"
