@@ -6,3 +6,5 @@
 - **8:23 AM:** At the *genkan* bulletin boards, Aoi checks the freshman rosters for Hazama and discovers they are both in **Class 1-B**.
 - **8:26 AM:** Aoi sprints to the gym. At Shoe Locker #18, Hazama meets his energetic Class 1-B locker neighbor, **Renji Takahashi** (#19).
 - **8:30 AM:** Hazama and Renji reach the Gymnasium just as the Entrance Ceremony begins; Aoi spots Hazama from backstage-left.
+- **8:43 AM:** Hazama loudly exclaims *"OH... I know her. I ran into her earlier!"* during Aoi's Freshman Representative speech.
+- **8:55 AM:** The Entrance Ceremony ends; Class 1-B is dismissed to their 2nd-floor homeroom.

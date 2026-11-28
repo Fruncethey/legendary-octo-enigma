@@ -164,3 +164,15 @@ Up on stage, Aoi's smooth speech hitched for a fraction of a second—*"...and s
 Beside him, Renji sank three inches lower into his folding chair, clapping a hand over his face before peeking at Hazama through his fingers.
 
 *"Shhh! Dude, why'd you say that out loud?!"* Renji hissed frantically. *"Wait—you actually ran into Tachibana earlier?! Like, literally?!"*
+
+"Yeah. I picked her up cuz she tripped," Hazama said casually.
+
+Renji's eyes went the size of dinner plates. He looked at Hazama's forearms, then up at the stage, then back at Hazama. *"You... picked her up?!"* he choked out in a fierce whisper. *"Bro, do you have any idea—"*
+
+On stage, Aoi delivered her final line—*"...and with that, let us make our three years at Sakuramachi High unforgettable. Thank you."*—and gave a crisp, formal bow. Polite applause echoed through the gym as she stepped down from the podium, her cheeks still faintly pink as she hurried off to the side.
+
+A moment later, Mr. Kurosawa stepped to the front of the rows with his clipboard. "Alright, first-years! Class 1-A, follow Ms. Sato! Class 1-B, line up by the east doors and head up to your homeroom on the second floor!"
+
+Chairs scraped loudly across the gym floor as students stood up in chattering waves. Renji slung his bag over his shoulder and glanced nervously toward the hallway—then back at Hazama.
+
+*"Hey, uh... Kurosawa's right there,"* Renji muttered under his breath. *"Are we making a break for your shoes in the genkan first, or are we just going straight up to 1-B and praying he doesn't notice?"*
