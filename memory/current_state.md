@@ -1,13 +1,12 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 3 -> 4 (Entrance Ceremony Ending)
+- **Story Status:** Chapter 1 — Scene 4 (Genkan Confrontation)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 8:55 AM
-- **Weather:** Crisp spring morning (indoors in the Gymnasium)
-- **Location:** Sakuramachi High School Gymnasium (Class 1-B row, students standing up to leave)
+- **Time of Day:** 8:58 AM
+- **Weather:** Crisp spring morning
+- **Location:** Main Building Entrance (*Genkan*), Shoe Locker #18, Sakuramachi High School
 - **Characters Present:**
-  - **Hazama Sarunoboru** (standing by his chair, heavy duffel bag & half-eaten onigiri)
-  - **Renji Takahashi** (ready to head out, eyeing Mr. Kurosawa near the doors)
-  - **Aoi Tachibana** (stepping off-stage, heading toward Class 1-B)
-  - **Mr. Kurosawa** (directing Class 1-B to head up to the 2nd floor homeroom)
-- **Immediate Situation:** The Entrance Ceremony just ended and Class 1-B is being dismissed to head up to their 2nd-floor homeroom. Renji just asked Hazama whether they should make a break for Hazama's abandoned outdoor shoes in the *genkan* first or head straight up to Class 1-B.
+  - **Hazama Sarunoboru** (wearing white *uwabaki*, heavy duffel bag)
+  - **Renji Takahashi** (hiding half a step behind Hazama's shoulder)
+  - **Aoi Tachibana** (holding Hazama's dirt-scuffed outdoor shoes with two fingers, glaring up at him)
+- **Immediate Situation:** Hazama and Renji snuck back to the *genkan* to rescue his outdoor shoes, only to find Aoi holding them. She just confronted Hazama about both leaving his shoes on the floor and shouting during her speech.

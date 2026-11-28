@@ -176,3 +176,23 @@ A moment later, Mr. Kurosawa stepped to the front of the rows with his clipboard
 Chairs scraped loudly across the gym floor as students stood up in chattering waves. Renji slung his bag over his shoulder and glanced nervously toward the hallway—then back at Hazama.
 
 *"Hey, uh... Kurosawa's right there,"* Renji muttered under his breath. *"Are we making a break for your shoes in the genkan first, or are we just going straight up to 1-B and praying he doesn't notice?"*
+
+"Oh yeah, let's go get them real quick," Hazama said.
+
+"Alright, stealth mode," Renji whispered, grinning as he peeled out of the Class 1-B line with Hazama and darted back down the covered walkway toward the *genkan*.
+
+The shoe-locker hall was quiet now that almost everyone had headed upstairs. Renji peeked around the corner, flashed a thumbs-up, and stepped up to **Locker #18**—only to freeze dead in his tracks.
+
+The floor in front of Locker #18 was completely empty.
+
+Instead, standing three feet away with her back turned—and holding Hazama's dirt-scuffed outdoor shoes by the heels with two pinched fingers—was **Aoi Tachibana**.
+
+"U-uh... hey, Tachibana!" Renji squeaked, instinctively taking half a step behind Hazama's broad shoulders.
+
+Aoi slowly turned around. Her chestnut ribbon was still immaculate, her posture still perfect—except for the faint pink lingering on her cheeks and the sharp, lethal glare aimed squarely at Hazama.
+
+"I took the shortcut from backstage," Aoi said, her voice dangerously calm as she held up his muddy shoes. "And imagine my surprise when I found *these* sitting in the middle of the walkway like an abandoned bear trap."
+
+She took a step closer, tilting her chin up to look him in the eye.
+
+"Care to explain *both* leaving your shoes in the middle of the floor *and* shouting in the middle of my Freshman Representative speech, Sarunoboru-kun?"
