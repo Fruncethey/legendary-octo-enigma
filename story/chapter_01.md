@@ -285,3 +285,15 @@ Before she could say more, Renji came bouncing over to their corner, slinging hi
 "Student Council room first—I have to drop off the ceremony attendance sheets," Aoi replied, standing up and neatly tucking her pastel-yellow rabbit pen into her pocket. She shot Renji a warning look, then glanced at Hazama. "Try not to let him get kidnapped by three different sports clubs at once, Takahashi-kun."
 
 "Hey, no promises—look at the guy!" Renji grinned, nudging Hazama's arm. "So what do you say, Hazama? Wanna go check out the courtyard club booths and see what kind of stuff this school's got, or are you heading straight home?"
+
+"Oh! Renji! Hey, what's a student council? Should I join that?" Hazama asked earnestly.
+
+Aoi froze mid-step halfway to the classroom door, whipping her head back around so fast her ribbon flared.
+
+Renji slapped his knee, howling with laughter. *"Pffft—wait, YOU wanna join the Student Council?!"* Catching his breath, he slung an arm around the back of the empty chair and grinned. "Okay, crash course: the Student Council is basically the super-serious school bosses. They run all the big events, control the club budgets, and write people up for crooked ties and untucked shirts. Tachibana here's been gunning for a spot since middle school!"
+
+"We do *not* just write people up for crooked ties!" Aoi snapped, marching two steps back toward them with her arms crossed. "We manage the entire student body's budget, coordinate the Cultural Festival, and uphold Sakuramachi High's—"
+
+She stopped mid-sentence, her eyes flicking over Hazama's strained *gakuran* collar, his mountain-sized duffel bag, and the face of a boy who had just announced *"I'M FROM MY HOUSE!"* to thirty-five strangers.
+
+"Wait a minute," Aoi said slowly, narrowing her eyes at him. "Why on earth would *you* want to join the Student Council, Sarunoboru-kun? You didn't even know what a homeroom was twenty minutes ago!"
