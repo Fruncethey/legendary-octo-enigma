@@ -19,3 +19,6 @@
 - **10:15 AM:** Choosing to stay with Aoi on the Student Council, Hazama tells her *"Plus, I like you. You're cool"* on the stairs, making her nearly trip before they report back to Reina.
 - **10:25 AM:** Dismissed for the day, Hazama and Aoi swap shoes at Locker #18 and walk down Sakura-zaka together toward Kichijoji Station.
 - **10:44 AM:** Discovering they live two streets apart in Kichijoji-Minamicho, Aoi treats Hazama to fresh melonpan at Sunroad Bakery and walks him to his front gate (where he tells her *"You eat cute, like a squirrel"*).
+
+## Day 2 — Tuesday, April 9 (Spring)
+- **7:54 AM:** Aoi meets Hazama outside his house in Kichijoji-Minamicho right before 7:55 AM as promised for the walk to school.

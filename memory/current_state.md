@@ -1,11 +1,11 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 10 (Sarunoboru House, Pre-Lunch)
-- **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 10:50 AM
-- **Weather:** Crisp spring morning
-- **Location:** Sarunoboru House (*Kichijoji-Minamicho 2-chome*, Tokyo)
+- **Story Status:** Chapter 2 — Scene 1 (Tuesday Morning Walk to School)
+- **Date & Day:** Tuesday, April 9 (Spring — Day 2 of School)
+- **Time of Day:** 7:54 AM
+- **Weather:** Crisp, sunny spring morning
+- **Location:** Kichijoji-Minamicho 2-chome (Outside Hazama's front gate)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (in the entryway/living room)
-  - **Hazama's Mother** (cooking lunch in the kitchen)
-- **Immediate Situation:** Hazama told his mom he made friends and school was pretty good. She told him to change out of his uniform and wash up before lunch, and that he has the afternoon free to explore the neighborhood or train.
+  - **Hazama Sarunoboru** (outside his house in his *gakuran* with top button undone, heavy duffel bag)
+  - **Aoi Tachibana** (just arrived at the corner right before 7:55 AM as promised)
+- **Immediate Situation:** Jumped to Tuesday morning. Aoi arrived right on time at 7:54 AM, greeted Hazama warmly, and asked if he slept alright and whether the giant brick in his duffel bag is another mountain rice ball.
