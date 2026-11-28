@@ -716,3 +716,7 @@ She gripped her satchel strap with both hands and looked up at him with a bright
 Stepping back around the corner, she raised one hand in a small wave. "I'll walk past this corner at **7:55 tomorrow morning**—so don't go near any train ticket gates! Bye, Sarunoboru-kun!"
 
 With a final flutter of her chestnut ribbon, Aoi hurried down the sunlit lane toward her own street, leaving Hazama standing outside his front gate with a still-warm melonpan in hand.
+
+Hazama pushed open the front door and stepped into the cozy entryway (*genkan*) of the Sarunoboru house. Cardboard moving boxes were still stacked neatly along the hallway wall, though through the living room's sliding glass door, a weathered wooden training post from the mountains had already been planted in the small backyard.
+
+"Welcome home, Hazama!" his mother called out, popping her head out of the kitchen with a dish towel over one shoulder and a warm, bright smile. "You're home early! How was your very first day at city high school? Did you make any friends—and... wait, is that a *melonpan* in your hand?"
