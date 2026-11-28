@@ -17,7 +17,8 @@
 
 ## Seating Chart, Lockers & Everyday Logistics
 - **Class:** 1-B (2nd Floor, East Wing)
-- **Hazama's Shoe Locker:** #18 (not yet visited)
+- **Hazama's Shoe Locker:** #18
+- **Renji Takahashi's Shoe Locker:** #19 (right next to Hazama)
 - **Hazama's Homeroom Seat:** Back row by the window (next to Aoi Tachibana, though neither knows this yet).
 
 ## Notable Texts & Messages

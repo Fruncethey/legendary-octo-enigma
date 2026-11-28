@@ -90,3 +90,11 @@ Before she could say more, the overhead speakers crackled to life with a crisp *
 Aoi's eyes went wide as she snapped her gaze up to the wall clock—**8:25 AM**.
 
 "Five minutes?! I'm actually going to be late!" she yelped, already backing away toward the covered walkway leading to the gym. She pointed furiously toward the rows of wooden cubbies on the left. "Your locker is **number 18**—put your outdoor shoes in there, slip on your white ones, and just follow the crowd to the gym! And... and don't do anything weird during my speech, okay?!"
+
+"Good! See you in 1-B!" Aoi called back, and then she bolted down the covered walkway with her chestnut ribbon streaming behind her.
+
+Left in the bustling *genkan*, the crowd of freshmen was rapidly thinning as students swapped into their white *uwabaki* and hurried toward the gymnasium. Over by the left wall, a wooden cubby labeled **18** stood open—right next to **19**, where a guy with messy sandy-brown hair and a slightly crooked tie was shoving his sneakers inside.
+
+The guy glanced up, caught sight of Hazama's broad shoulders straining against his *gakuran*, the heavy canvas duffel bag, and the giant bamboo-wrapped rice ball still in his hand—and froze mid-motion.
+
+"Whoa," the boy breathed, his eyes lighting up like he'd just spotted a rare boss character. "Dude... you're **18**? That means we're locker neighbors! I'm **Renji Takahashi**, Class 1-B! Wait—were you just talking to *Tachibana*?! And why do you look like you could bench-press a vending machine?!"
