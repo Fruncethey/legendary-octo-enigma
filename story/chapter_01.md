@@ -297,3 +297,17 @@ Renji slapped his knee, howling with laughter. *"Pffft—wait, YOU wanna join th
 She stopped mid-sentence, her eyes flicking over Hazama's strained *gakuran* collar, his mountain-sized duffel bag, and the face of a boy who had just announced *"I'M FROM MY HOUSE!"* to thirty-five strangers.
 
 "Wait a minute," Aoi said slowly, narrowing her eyes at him. "Why on earth would *you* want to join the Student Council, Sarunoboru-kun? You didn't even know what a homeroom was twenty minutes ago!"
+
+"Ah. They manage the *body*? I can do that too!" Hazama declared. Dropping smoothly into a rock-solid fighting stance right between the desks—knees bent, center low, fists raised while his *gakuran* seams audibly creaked—he squinted seriously at Aoi. "So it's like a fight club?"
+
+For two full seconds, nobody moved.
+
+Then Renji doubled over, clutching his stomach and laughing so hard he nearly toppled out of the empty chair. *"A FIGHT CLUB?! BRO, NO—'STUDENT BODY' MEANS ALL THE STUDENTS! HAHAHAHA! Oh man, my ribs hurt!"*
+
+Aoi stared at Hazama's dead-serious martial arts stance—annoyingly balanced, sharp, and intimidatingly solid—and felt her left eye twitch violently. She pinched the bridge of her nose and let out the deepest, longest sigh of her entire life.
+
+"It is *not* a fight club!" Aoi snapped, her cheeks flushing pink from sheer exasperation. "If you walk into the Student Council room looking like that, the President will have a stroke! Put your fists down before someone thinks you're challenging the chalkboard!"
+
+She dropped her hand, her gaze lingering for half a second on the effortless precision of his stance despite herself.
+
+"...Wait. Why *is* your stance so sharp, anyway? Are you actually some kind of martial artist, Sarunoboru-kun?"
