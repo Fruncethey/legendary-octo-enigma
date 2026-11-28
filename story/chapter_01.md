@@ -375,3 +375,17 @@ Reina paused mid-blink. A tiny, genuine spark of dry amusement flickered in her 
 She leaned forward slightly, resting her chin in one palm as she looked Hazama over with newfound interest.
 
 "First of all, the Student Council isn't a club, Sarunoboru-kun," Reina said smoothly. "Second... I'm curious. Most freshmen built like you get dragged straight to the Judo or Karate dojo before they even finish putting their shoes away. Why the Student Council?"
+
+"Because you guys seem like a cool bunch of bosses up in here," Hazama said earnestly. "And plus, Tachibana-san is in the club and I know her."
+
+Beside him, Aoi's face turned bright scarlet in half a second. "W-what—I'm not even officially on the Council yet! And don't say it like we're a yakuza gang—*'cool bunch of bosses'*?!"
+
+Reina raised one sleek eyebrow. Her dark-violet eyes flicked smoothly from Hazama's dead-serious expression to Aoi's furiously blushing cheeks—and a slow, knowing, almost feline smile touched the corners of her lips.
+
+"A cool bunch of bosses," Reina repeated softly, clearly enjoying herself. "Well, Tachibana-san submitted her application early, and she *is* our top first-year candidate."
+
+Before Aoi could protest, Reina slid open a desk drawer, pulled out a crisp **Student Council Provisional Application**, and placed it neatly on the desk in front of Hazama alongside a ballpoint pen.
+
+"P-President?!" Aoi squeaked in horror. "You're actually giving him an application?!"
+
+"We have an opening for a General Affairs helper," Reina said smoothly, eyeing Hazama's broad shoulders. "Fair warning, Sarunoboru-kun: it's mostly hauling heavy event crates, mediating between rowdy club captains, and surviving Tachibana-san's color-coded schedules. Still interested?"
