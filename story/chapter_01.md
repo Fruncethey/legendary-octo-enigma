@@ -504,3 +504,19 @@ Beside them, Aoi's left eye twitched as she watched Hazama's attention get compl
 "Aw, come on, Tachibana, just one quick board-break won't hurt!" Renji chimed in eagerly, grinning from ear to ear. "Look at his arms—I gotta see this!"
 
 Daichi laughed and snatched a thick pine breaking board off the booth table, holding it up with a challenging grin. "Tell you what, first-year—once you set our table and box down right there, give this board a shot! Let's see what you've got!"
+
+"Ah, but... Tachibana-san is giving me an order, and I have to listen to her," Hazama replied earnestly.
+
+For half a beat, nobody around the booth breathed.
+
+Then Aoi's clipboard slipped an inch in her hands as her entire face turned nuclear crimson.
+
+"W-w-what are you saying out loud like—like some kind of—" Aoi stammered, waving her pastel-yellow rabbit pen furiously while a handful of nearby freshmen turned to stare and giggle. "I'm *not* giving you orders! We're just doing Student Council work!!"
+
+Renji grabbed both sides of his own head, grinning like a maniac. *"DUUUUDE!! 'Tachibana-san is giving me an order'?! Since when are you her personal bodyguard?!"*
+
+Daichi blinked once in stunned silence—then threw his head back and roared with laughter. "HAHAHA! Alright, alright, fair enough! Gotta respect a guy who sticks to his duty—even if it's for the Student Council!"
+
+He stepped aside and tapped an open patch of pavement next to his booth. "Just set our box and table right here, and we'll settle that board-breaking challenge another time! Don't think I'm giving up on recruiting you, though, first-year!"
+
+Aoi hid half her burning face behind the clipboard, clearing her throat sharply. "J-just put their box down so we can finish the Art Club delivery, Sarunoboru-kun!"

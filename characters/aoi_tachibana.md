@@ -9,4 +9,4 @@
   - Has a soft spot for cute stationery and secretly eats melonpan behind the bike sheds when stressed.
 - **Role:** Freshman Representative at the Entrance Ceremony; aiming for Student Council.
 - **Dynamic with Hazama:** Exasperated by his lack of common sense, yet secretly flustered by his blunt, genuine warmth (he called being her seat neighbor "a good thing" and made her blush twice in one morning).
-- **Current State:** Seated next to Hazama in Class 1-B (back row by the window), nervously coaching him before self-introductions reach their row.
+- **Current State:** In the courtyard with Hazama, hiding her flaming face behind her Student Council clipboard after Hazama turned down the Karate Club Captain to follow her "orders."
