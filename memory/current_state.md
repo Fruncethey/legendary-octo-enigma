@@ -1,11 +1,11 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 9 (Sunroad Bakery, Kichijoji)
+- **Story Status:** Chapter 1 — Scene 9 (Kichijoji-Minamicho Residential Street)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 10:35 AM
-- **Weather:** Crisp spring morning (inside Sunroad Shopping Arcade)
-- **Location:** Outside Sunroad Bakery, Sunroad Shopping Arcade, Kichijoji, Tokyo
+- **Time of Day:** 10:39 AM
+- **Weather:** Crisp spring morning, sunny and calm
+- **Location:** Kichijoji-Minamicho residential street (walking toward Hazama's house, near Inokashira Park)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (walking with Aoi, feeling a little hungry)
-  - **Aoi Tachibana** (holding her coin purse, eyeing the fresh melonpan)
-- **Immediate Situation:** Hazama admitted he's a little hungry. Aoi—who secretly loves melonpan—offered to treat him to a snack as thanks for carrying the boxes, asking if he's ever had city melonpan or prefers a hot beef croquette from next door.
+  - **Hazama Sarunoboru** (holding a warm, freshly baked melonpan Aoi bought for him)
+  - **Aoi Tachibana** (eating her own melonpan, smiling softly then getting shy)
+- **Immediate Situation:** Aoi bought two warm melonpan at Sunroad Bakery and gave one to Hazama. As they walk down the quiet street toward his house, she took a happy bite of hers and asked what he thinks of it.

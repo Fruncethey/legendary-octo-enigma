@@ -676,3 +676,15 @@ Aoi's gaze flicked automatically toward the glass display window of the **Sunroa
 "W-well, I *did* rush out the door without eating much because of my speech," Aoi said, stepping toward the bakery counter and fishing a neat little coin purse out of her satchel.
 
 She glanced up at Hazama, her ears faintly pink. "Since you carried all those heavy boxes for me earlier... I can treat you to something small. Have you ever had city **melonpan** before? Or do you want a hot **beef croquette** from next door?"
+
+"Uhm...... I dunno?" Hazama said, squinting at the bakery display like it was a riddle.
+
+Aoi blinked, then let out a soft sigh as the faintest, fond smile tugged at her lips. "Alright, melonpan it is. Trust me—nobody regrets fresh melonpan."
+
+She stepped up to the counter, paid neatly from her coin purse, and returned holding two warm, crispy-topped **melonpan** wrapped in crinkly white paper sleeves.
+
+"Here," Aoi said, holding one out to him. "Careful, it's still warm from the oven."
+
+They walked out of the covered arcade onto the quiet, sunlit residential streets of **Kichijoji-Minamicho**, with the tall green trees of **Inokashira Park** rising just a few blocks ahead. Aoi took a small bite of her own melonpan—her rigid "honor student" posture melting for half a second into pure, quiet contentment before she realized he might be watching.
+
+Her ears turned pink again as she quickly swallowed and looked up at him. "S-so? Have you tried it yet? What do you think?"
