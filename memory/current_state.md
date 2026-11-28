@@ -1,11 +1,11 @@
 # Current State
 
-- **Story Status:** Chapter 1 — Scene 9 (Walking Home / Bottom of Sakura-zaka)
+- **Story Status:** Chapter 1 — Scene 9 (Sunroad Shopping Arcade, Kichijoji)
 - **Date & Day:** Monday, April 8 (Spring — Entrance Ceremony Day)
-- **Time of Day:** 10:25 AM
-- **Weather:** Crisp spring morning, bright sunshine, cherry petals drifting
-- **Location:** Bottom of Sakura-zaka, heading toward Kichijoji Station / Sunroad Shopping Arcade
+- **Time of Day:** 10:32 AM
+- **Weather:** Crisp spring morning (walking under the covered Sunroad Shopping Arcade)
+- **Location:** Sunroad Shopping Arcade, Kichijoji, Tokyo (on the way to Hazama's & Aoi's neighborhood)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (changed back into his dirt-scuffed outdoor shoes from Locker #18, carrying his heavy duffel bag)
-  - **Aoi Tachibana** (walking beside Hazama with her leather satchel)
-- **Immediate Situation:** Hazama admitted he forgot what train he took. Aoi sighed, made sure he got his shoes from Locker #18, and is walking him toward Kichijoji Station. At the bottom of the hill, she just asked if he actually lives in Kichijoji or took the Chuo Line from somewhere else.
+  - **Hazama Sarunoboru** (walking with his folded address paper back in hand, heavy duffel bag)
+  - **Aoi Tachibana** (walking beside Hazama, slightly pink-cheeked after realizing they live two streets apart)
+- **Immediate Situation:** Aoi read Hazama's address (*Kichijoji-Minamicho 2-chome*, near Inokashira Park)—realizing he lives walking distance away and only two streets over from her own house! As they enter Sunroad Shopping Arcade past bakeries and croquette shops, she just asked if he's hungry.

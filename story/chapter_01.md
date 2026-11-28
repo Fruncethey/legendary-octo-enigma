@@ -652,3 +652,19 @@ Aoi pinched the bridge of her nose and let out a long, weary sigh. "How on earth
 They headed down the stairs to the quiet *genkan*, swapped back into their outdoor shoes, and stepped out into the bright spring sunshine. Cherry blossom petals drifted lazily down Sakura-zaka as they walked past the iron school gates together.
 
 Aoi adjusted her satchel strap and glanced up at Hazama as they reached the bottom of the hill. "Wait—you *do* live in Kichijoji, right? Or did you actually take the Chuo Line from somewhere else this morning?"
+
+"I dunno," Hazama said, reaching into his pocket and unfolding a slightly crumpled piece of paper with a Japanese address written on it in bold brush-pen kanji. "Where is this?"
+
+Aoi took the paper carefully and smoothed it flat against her palm. Her eyes scanned the address—*Musashino-shi, Kichijoji-Minamicho, 2-chome...*
+
+She blinked once. Then twice. She even tilted the paper slightly to make sure she hadn't misread the street numbers.
+
+"Wait a second," Aoi said slowly, looking up at him in disbelief. "That's... three blocks past the Sunroad bakery, right near Inokashira Park. You live *walking distance* from Kichijoji Station! Why on earth did you take a train this morning?!"
+
+Her cheeks flushed a faint pink as she realized the rest of it, handing the folded paper neatly back to him.
+
+"I... actually live two streets over from there," Aoi muttered, looking ahead down the street toward the covered **Sunroad Shopping Arcade**. "So I guess I'm walking you the whole way."
+
+As they stepped under the arcade's bright glass roof—surrounded by the warm smell of freshly baked melonpan and sizzling croquettes—Aoi glanced sideways at his heavy canvas duffel bag.
+
+"Wait... didn't you only eat half of that giant rice ball earlier? Are you hungry?"
