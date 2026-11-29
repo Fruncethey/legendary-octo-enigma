@@ -21,3 +21,21 @@ They strolled past the edge of Sunroad Shopping Arcade—where the bakery shutte
 As they waited at a quiet crosswalk, Aoi's eyes drifted up to Hazama's collar. She hesitated for half a second, then frowned lightly.
 
 "Um... Sarunoboru-kun. Your top button is undone again," Aoi pointed out, stepping half a pace closer. "If Mr. Kurosawa catches you at the gate like that, he'll give you a uniform warning on day two. Does it actually not close, or did you just forget to button it?"
+
+"Oh... whenever I try to button it, it feels too tight," Hazama admitted.
+
+Aoi blinked, eyeing the thick, stiff collar strained across his broad shoulders, then let out a soft sigh. "Hold still for a second."
+
+Stepping right in front of him, she rose slightly onto the tips of her loafers and reached up with both hands. Her fingers tugged the dark-navy fabric together carefully, coaxing the top brass button through the hole—her knuckles brushing lightly against his collarbone as she fastened it.
+
+The instant it clicked shut, Aoi seemed to realize how close she was standing—inches from his chest—and her cheeks flushed a sudden, bright pink. She hopped back half a pace and cleared her throat furiously.
+
+"T-there!" she stammered, smoothing down her own blazer. "Just... exhale when you button it in the morning, okay? And ask your parents for a larger size before summer, or you're going to launch a button across the classroom."
+
+The crosswalk chirped green, and they walked the rest of the way up **Sakura-zaka** together. Sure enough, **Mr. Kurosawa** stood beside the main gate with his clipboard, eyeing incoming students like a hawk. He gave Hazama's neatly buttoned collar a sharp once-over, grunted *"Morning, Tachibana, Sarunoboru,"* and waved them through.
+
+Aoi let out a tiny, triumphant smile as they stepped into the *genkan*—until a loud gasp echoed from **Locker #19**.
+
+Renji was halfway through untying his sneakers, staring wide-eyed at the two of them walking in side by side.
+
+*"YO—WAIT A MINUTE!!"* Renji yelped, pointing between them. *"Did you two walk to school TOGETHER?!"*

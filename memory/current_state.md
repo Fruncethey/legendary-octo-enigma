@@ -1,11 +1,12 @@
 # Current State
 
-- **Story Status:** Chapter 2 — Scene 1 (Tuesday Morning Walk to School)
+- **Story Status:** Chapter 2 — Scene 2 (School Genkan, Shoe Lockers #18 & #19)
 - **Date & Day:** Tuesday, April 9 (Spring — Day 2 of School)
-- **Time of Day:** 8:02 AM
+- **Time of Day:** 8:10 AM
 - **Weather:** Crisp, sunny spring morning
-- **Location:** Crosswalk on the way to Sakuramachi High School (Kichijoji, Tokyo)
+- **Location:** Main Building Entrance (*Genkan*), Shoe Lockers #18–19, Sakuramachi High School
 - **Characters Present:**
-  - **Hazama Sarunoboru** (walking to school with Aoi; top *gakuran* button undone; giant onigiri in duffel bag)
-  - **Aoi Tachibana** (walking beside Hazama, stepping half a pace closer at the crosswalk)
-- **Immediate Situation:** Aoi laughed about Hazama's giant rice ball and walked with him toward school. Waiting at a crosswalk, she noticed his top *gakuran* button is undone again and asked if it doesn't close or if he just forgot, warning him about Mr. Kurosawa at the gate.
+  - **Hazama Sarunoboru** (wearing *gakuran* with top button fastened by Aoi, heavy duffel bag)
+  - **Aoi Tachibana** (standing beside Hazama, slightly proud after getting him past Mr. Kurosawa)
+  - **Renji Takahashi** (by Locker #19, pointing at them in shock)
+- **Immediate Situation:** Aoi buttoned Hazama's tight top collar button at the crosswalk (blushing when she realized how close she was), helping him pass Mr. Kurosawa's uniform check at the gate. Walking into the *genkan* together, Renji spotted them and yelped: *"Did you two walk to school TOGETHER?!"*

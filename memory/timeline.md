@@ -22,3 +22,4 @@
 
 ## Day 2 — Tuesday, April 9 (Spring)
 - **7:54 AM:** Aoi meets Hazama outside his house in Kichijoji-Minamicho right before 7:55 AM as promised for the walk to school.
+- **8:10 AM:** Aoi buttons Hazama's tight top *gakuran* button at the crosswalk so he passes Mr. Kurosawa's gate check; Renji spots them arriving at the *genkan* together.
