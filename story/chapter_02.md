@@ -157,3 +157,19 @@ She picked up a neat slice of golden *tamagoyaki* with her chopsticks, paused fo
 "Well... if it *is* just plain rice, you can have a piece of *tamagoyaki*, Sarunoboru-kun," Aoi said quietly. "My mom always packs extra anyway."
 
 Behind Aoi's shoulder, Renji froze mid-chew, his eyes going wide as saucers as he stared at the homemade bento being offered to Hazama.
+
+"Oh no, it's ok," Hazama said firmly, holding his giant rice sphere with both hands. "I gotta finish this before I accept handouts."
+
+Aoi blinked, her chopsticks hovering in midair for a second before she pulled her bento back, puffing her cheeks out slightly. "H-handouts?! I was just being polite! Fine, suit yourself—eat your five-pound rice ball first then!"
+
+Behind her, Renji slapped his knee and howled with laughter. *"HAHAHAHA! 'Before I accept handouts'!! Oh man, Tachibana just got turned down for a giant rice ball!"*
+
+"I did *not* get turned down!!" Aoi snapped, her face turning pink as she popped the *tamagoyaki* into her own mouth.
+
+Before Renji could tease her again, the heavy metal **Rooftop Door** *creaked* open.
+
+All three of them froze—expecting Mr. Kurosawa with his clipboard. Instead, **Reina Kisaragi** stepped smoothly out onto the sunlit concrete, holding a thermos of roasted green tea and a neat lunch box.
+
+Reina paused, her dark-violet eyes sweeping over the bent padlock latch, Aoi's flustered face, Renji's guilty grin, and the bowling-ball-sized rice sphere in Hazama's hands.
+
+"Well, well," Reina murmured, a slow, dry smile curving her lips. "I came up here for some quiet air, and instead I find our top first-year candidate... conducting a thorough rooftop inspection?"

@@ -2,11 +2,12 @@
 
 - **Story Status:** Chapter 2 — Scene 5 (School Rooftop — Lunch Break)
 - **Date & Day:** Tuesday, April 9 (Spring — Day 2 of School)
-- **Time of Day:** 12:26 PM
+- **Time of Day:** 12:28 PM
 - **Weather:** Clear blue sky, warm spring breeze
-- **Location:** Sakuramachi High School Rooftop (by the wooden bench & water tower)
+- **Location:** Sakuramachi High School Rooftop
 - **Characters Present:**
-  - **Hazama Sarunoboru** (holding his mystery bowling-ball-sized rice ball)
-  - **Aoi Tachibana** (sitting on the bench, blushing faintly while offering Hazama a piece of *tamagoyaki* from her bento)
-  - **Renji Takahashi** (frozen mid-chew on his egg sandwich, eyes wide at Aoi offering homemade bento)
-- **Immediate Situation:** Hazama said he doesn't know what's inside the giant rice ball. Aoi giggled and shyly offered him a piece of *tamagoyaki* from her homemade bento if it's just plain rice—leaving Renji wide-eyed behind her.
+  - **Hazama Sarunoboru** (holding his giant mystery rice ball)
+  - **Aoi Tachibana** (on the wooden bench, caught "inspecting" the rooftop)
+  - **Renji Takahashi** (sitting on the concrete, frozen with a guilty grin)
+  - **Reina Kisaragi** (2nd-year Student Council President, just stepped onto the rooftop with her thermos and lunch)
+- **Immediate Situation:** Hazama honorably turned down Aoi's *tamagoyaki* until he finishes his giant rice ball. Moments later, President Reina Kisaragi walked out onto the rooftop, spotted the broken latch and all three of them, and asked Aoi with a dry smile if she's conducting a "thorough rooftop inspection."
