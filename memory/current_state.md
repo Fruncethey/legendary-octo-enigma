@@ -1,12 +1,12 @@
 # Current State
 
-- **Story Status:** Chapter 2 — Scene 4 (Class 1-B, Heading to Rooftop)
+- **Story Status:** Chapter 2 — Scene 5 (School Rooftop — Lunch Break)
 - **Date & Day:** Tuesday, April 9 (Spring — Day 2 of School)
-- **Time of Day:** 12:17 PM
-- **Weather:** Crisp, sunny spring noon
-- **Location:** Class 1-B Homeroom (2nd Floor, East Wing, Sakuramachi High School)
+- **Time of Day:** 12:22 PM
+- **Weather:** Clear blue sky, warm spring breeze, cherry blossom petals drifting
+- **Location:** Sakuramachi High School Rooftop (unlocked via broken latch)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (by his desk with his heavy duffel bag)
-  - **Aoi Tachibana** (holding her pale-yellow-wrapped bento box, blushing faintly at her own excuse)
-  - **Renji Takahashi** (grinning wildly at Aoi's "inspection" excuse)
-- **Immediate Situation:** Hazama asked Aoi if he should check out the rooftop. Aoi officially said no—then immediately pivoted to *"if the latch is broken, it's a safety hazard that needs to be inspected,"* grabbed her bento, and told Hazama to grab his lunch so they can go "inspect" the rooftop door.
+  - **Hazama Sarunoboru** (standing on the rooftop with his heavy duffel bag)
+  - **Aoi Tachibana** (holding her pale-yellow-wrapped bento, "officially" noting the broken latch for a post-lunch report)
+  - **Renji Takahashi** (sitting by the wooden bench in the sun, eager to see Hazama's lunch)
+- **Immediate Situation:** They found the rooftop door unlocked with a bent latch. Aoi declared it a "safety hazard" to report after lunch, and Renji just flopped down by the bench asking Hazama to open his duffel bag and show them his mountain lunch.

@@ -125,3 +125,15 @@ Then she paused for half a beat, glancing out the window at the packed, noisy co
 Renji's jaw dropped into a huge, wicked grin. *"OHHH, 'strictly for inspection purposes'! Smooth, Tachibana, real smooth!"*
 
 "Shut up, Takahashi-kun, or I'm leaving you in the stairwell!" Aoi snapped, pulling a neat bento box wrapped in a pale-yellow cloth out of her satchel. She glanced back at Hazama. "Grab your lunch, Sarunoboru-kun—let's go 'inspect' the rooftop door."
+
+"Oh, ok!" Hazama said, hoisting his heavy duffel bag over his shoulder.
+
+The three of them crept up the East Wing stairs past the fourth floor to the heavy metal **Rooftop Door** at the top landing. Renji gave the doorknob a cautious twist—and sure enough, the padlock dangled uselessly from a bent latch. With a soft *creak*, the door swung wide open into bright midday sunlight.
+
+A warm spring breeze swept over them, carrying stray cherry blossom petals across the quiet concrete rooftop. Beyond the chain-link fence, the rooftops of Kichijoji stretched out toward the green canopy of Inokashira Park under a clear blue sky.
+
+Aoi stepped out first, dutifully poking the bent metal latch with the end of her rabbit pen. "Hmm. Yes, definitely a broken latch. A serious safety hazard. I'll... write up a report for President Kisaragi *after* lunch."
+
+Renji immediately flopped onto the sunlit concrete beside a wooden bench against the water-tower wall, grinning up at Hazama.
+
+"Man, this spot is awesome! Alright, Hazama—open that duffel bag! Let's see what kind of monster mountain lunch you brought today!"
