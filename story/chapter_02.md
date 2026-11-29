@@ -39,3 +39,13 @@ Aoi let out a tiny, triumphant smile as they stepped into the *genkan*—until a
 Renji was halfway through untying his sneakers, staring wide-eyed at the two of them walking in side by side.
 
 *"YO—WAIT A MINUTE!!"* Renji yelped, pointing between them. *"Did you two walk to school TOGETHER?!"*
+
+"Oh, yea!" Hazama said cheerfully. "She lives nearby and helped me get here."
+
+Renji's grin split his face in half as he wiggled his eyebrows dramatically. *"LIVES NEARBY, HUH?! Walking to school together on Day Two?! Man, you move FAST, Hazama!"*
+
+Aoi's ears flared bright pink as she opened her own shoe cubby two rows over. "I only walked with him so he wouldn't get lost or try to climb a train station again, Takahashi-kun! Don't make it sound weird!"
+
+Renji burst out laughing. *"Climb a train station?! Okay, I definitely need the full story at lunch!"* He shoved his sneakers into Locker #19, slipped on his white *uwabaki*, and tapped the door of **Locker #18** for Hazama.
+
+"Anyway, actual classes start today—first period's in ten minutes," Renji said, eyeing Hazama's bulging canvas duffel bag with a grin. "Wait... you *did* bring notebooks and pencils today, right? Or is that bag still ninety percent giant rice balls?"
