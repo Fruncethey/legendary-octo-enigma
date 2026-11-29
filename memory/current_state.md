@@ -1,12 +1,12 @@
 # Current State
 
-- **Story Status:** Chapter 2 — Scene 4 (Class 1-B, Lunch Bell)
+- **Story Status:** Chapter 2 — Scene 4 (Class 1-B, Heading to Rooftop)
 - **Date & Day:** Tuesday, April 9 (Spring — Day 2 of School)
-- **Time of Day:** 12:15 PM
+- **Time of Day:** 12:17 PM
 - **Weather:** Crisp, sunny spring noon
 - **Location:** Class 1-B Homeroom (2nd Floor, East Wing, Sakuramachi High School)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (at his back-row window desk with his heavy duffel bag & giant mountain onigiri)
-  - **Aoi Tachibana** (zipping her pencil case, reminding Renji the rooftop is supposed to be locked)
-  - **Renji Takahashi** (eager to see Hazama's giant mountain bento and go to the rooftop/courtyard/cafeteria)
-- **Immediate Situation:** Hazama read page 12 aloud cleanly (with a tiny whispered assist from Aoi on one kanji). Morning classes finished and the lunch bell just rang. Renji asked Hazama whether they should eat in the courtyard, the cafeteria, or check if the rooftop door is actually open.
+  - **Hazama Sarunoboru** (by his desk with his heavy duffel bag)
+  - **Aoi Tachibana** (holding her pale-yellow-wrapped bento box, blushing faintly at her own excuse)
+  - **Renji Takahashi** (grinning wildly at Aoi's "inspection" excuse)
+- **Immediate Situation:** Hazama asked Aoi if he should check out the rooftop. Aoi officially said no—then immediately pivoted to *"if the latch is broken, it's a safety hazard that needs to be inspected,"* grabbed her bento, and told Hazama to grab his lunch so they can go "inspect" the rooftop door.

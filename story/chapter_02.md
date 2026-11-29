@@ -109,3 +109,19 @@ The moment the fourth-period teacher stepped out, Renji sprang up from his middl
 Beside them, Aoi zipped her pencil case shut and frowned slightly. "The rooftop door is supposed to be locked by Student Council rules, Takahashi-kun. You're not planning on sneaking up there, are you?"
 
 Renji grinned shamelessly. "Hey, rumor says the latch is broken! What do you say, Hazama—courtyard, cafeteria, or should we go see if the rooftop's actually open?"
+
+"Hmmmmmmmmmmmmmmmm," Hazama hummed, tilting his head toward Aoi. "Should I, Tachibana-san?"
+
+Renji nearly choked on air, slapping a hand over his mouth. *"Bro, you can't ask HER if you should break the rules!!"*
+
+Aoi blinked, caught completely off-guard that Hazama had actually stopped to ask her. Her cheeks warmed a faint pink, and she straightened her posture with stern, official dignity, tapping her pastel-yellow rabbit pen against her chin.
+
+"Officially, as a Student Council candidate, I am obligated to say **no**," Aoi declared crisply. "The rooftop is strictly off-limits."
+
+Then she paused for half a beat, glancing out the window at the packed, noisy courtyard below—and back at Hazama's giant duffel bag.
+
+"...*However*," Aoi added, lowering her voice conspiratorially as her ears turned pink, "if the latch *is* actually broken, that's technically a campus safety hazard that needs to be inspected and reported to President Kisaragi. So, strictly for inspection purposes... I suppose I should come check it."
+
+Renji's jaw dropped into a huge, wicked grin. *"OHHH, 'strictly for inspection purposes'! Smooth, Tachibana, real smooth!"*
+
+"Shut up, Takahashi-kun, or I'm leaving you in the stairwell!" Aoi snapped, pulling a neat bento box wrapped in a pale-yellow cloth out of her satchel. She glanced back at Hazama. "Grab your lunch, Sarunoboru-kun—let's go 'inspect' the rooftop door."
