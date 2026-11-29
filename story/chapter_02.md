@@ -187,3 +187,15 @@ Renji let out a huge breath of relief. *"Wait—you're not gonna write us up, Pr
 "Since I technically came up here for some fresh air myself, it would be hypocritical to report you," Reina replied evenly, taking a serene sip from her thermos cup. "Let's just agree the latch broke five minutes ago, and you three are keeping an eye on it."
 
 Her dark-violet eyes flicked back to Hazama's hands with dry amusement. "Besides... I'm mildly curious what 'Hazam'-kun is actually eating."
+
+"...You can't see it?" Hazama asked, holding the giant sphere up slightly. "It's a rice ball!"
+
+Reina blinked once, then let out a soft, genuine laugh behind her thermos cup. "Yes, I can see that—it's just roughly the diameter of a volleyball."
+
+Renji grinned wildly from the concrete. "I'm telling you, President, there's gotta be a whole roasted chicken hidden in the middle! Come on, Hazama, take a bite already so we can find out!"
+
+Aoi sat back down on the bench, nudging her bento into her lap with a small huff. "I already offered him some *tamagoyaki*, and he refused to accept 'handouts' until he finishes it..."
+
+Reina's dark-violet eyes glinted with quiet amusement as she glanced between Aoi and Hazama. "Oh? Turning down Tachibana-san's homemade bento? You really are a man of strict principles, 'Hazam'-kun."
+
+Aoi's ears flared pink immediately. "P-President! Please don't phrase it like that—!"
