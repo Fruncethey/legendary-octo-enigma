@@ -199,3 +199,19 @@ Aoi sat back down on the bench, nudging her bento into her lap with a small huff
 Reina's dark-violet eyes glinted with quiet amusement as she glanced between Aoi and Hazama. "Oh? Turning down Tachibana-san's homemade bento? You really are a man of strict principles, 'Hazam'-kun."
 
 Aoi's ears flared pink immediately. "P-President! Please don't phrase it like that—!"
+
+With a few massive, determined bites, Hazama demolished the entire volleyball-sized rice ball—chewing, swallowing, and wiping his hands clean in record time.
+
+"Well, now I can have some of Tachibana-san's bento!" Hazama announced brightly.
+
+Renji's jaw hit the concrete. He stared at Hazama's empty hands, then down at his own half-eaten egg sandwich. *"NO WAY—YOU JUST INHALED A FIVE-POUND RICE BALL IN TEN SECONDS?! ARE YOU EVEN HUMAN?!"*
+
+Even Reina paused mid-sip, her eyebrows lifting a fraction in genuine astonishment. "Impressive."
+
+Aoi blinked twice, stunned—and then a bright, flustered pink spread across her cheeks as a tiny, helpless smile tugged at her mouth. She picked up a neat slice of golden *tamagoyaki* with her chopsticks and held it out toward him.
+
+"F-fine! You finished it, so you earned it. Say *'ahh'*—uh, I mean, *here!* Just—just take it, okay?!"
+
+Renji clapped both hands over his mouth, shaking violently with silent laughter. *"OOOOOH!! DID SHE JUST ALMOST SAY 'SAY AHH'?! PRESIDENT, DID YOU HEAR THAT?!"*
+
+Reina took a serene sip of her roasted green tea, smiling faintly. "I heard nothing, Takahashi-kun. My ears are purely ornamental."
