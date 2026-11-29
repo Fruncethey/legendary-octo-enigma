@@ -30,3 +30,4 @@
 - **12:22 PM:** Hazama, Aoi, and Renji discover the rooftop latch is indeed broken and settle on the sunlit rooftop for lunch.
 - **12:28 PM:** President **Reina Kisaragi** catches Hazama, Aoi, and Renji having lunch on the off-limits rooftop.
 - **12:35 PM:** Hazama inhales his giant rice ball and then eats Aoi's entire homemade bento; Reina gives Aoi a spare sandwich.
+- **3:15 PM:** Classes end for Day 2; Renji and Aoi agree to take Hazama to Sunroad to buy school supplies and visit the Kichijoji arcade.

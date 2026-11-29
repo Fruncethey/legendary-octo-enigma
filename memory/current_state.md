@@ -1,12 +1,12 @@
 # Current State
 
-- **Story Status:** Chapter 2 — Scene 6 (2nd Floor Hallway Outside Class 1-B)
+- **Story Status:** Chapter 2 — Scene 7 (Class 1-B, After-School Dismissal)
 - **Date & Day:** Tuesday, April 9 (Spring — Day 2 of School)
-- **Time of Day:** 12:52 PM
+- **Time of Day:** 3:16 PM
 - **Weather:** Crisp, sunny spring afternoon
-- **Location:** 2nd Floor Hallway outside Class 1-B, Sakuramachi High School
+- **Location:** Class 1-B Homeroom (2nd Floor, East Wing, Sakuramachi High School)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (outside Class 1-B, never heard of an arcade)
-  - **Aoi Tachibana** (reminding them about the notebook, pencil, and Ms. Mizuki's signature)
-  - **Renji Takahashi** (shocked that Hazama doesn't know what an arcade is)
-- **Immediate Situation:** Hazama asked what an arcade is. Renji enthusiastically explained fighting games, rhythm games, and claw machines, while Aoi reminded them about buying supplies and getting Ms. Mizuki's signature. Renji just asked if Hazama has seriously never played a video game before.
+  - **Hazama Sarunoboru** (by his back-row window desk with Aoi's borrowed light-blue notebook & mechanical pencil)
+  - **Aoi Tachibana** (packing her satchel, agreeing to come along to make sure he buys a notebook & pencil)
+  - **Renji Takahashi** (hyped to take Hazama to Sunroad and the Kichijoji arcade)
+- **Immediate Situation:** Afternoon classes finished and school was dismissed at 3:15 PM. Renji and Aoi are both coming along to Sunroad Shopping Arcade (to buy Hazama's notebook/pencil and visit the Kichijoji arcade). Renji just asked if Hazama is ready to head down to the shoe lockers.

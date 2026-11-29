@@ -265,3 +265,21 @@ Renji stopped dead on the stairwell landing, gripping the wooden handrail as if 
 Stepping onto the second-floor hallway outside Class 1-B, Aoi glanced back over her shoulder with a mild, exasperated sigh. "Don't corrupt him with claw machines on day two, Takahashi-kun. He still has to buy his own notebook and pencil first—and get Ms. Mizuki's signature on his Student Council form."
 
 "Oh, he'll get the notebook *and* dominate the arcade!" Renji declared, eyeing Hazama in amazement. "Wait... have you seriously never played a video game before, Hazama?!"
+
+"No. I've only heard of them," Hazama admitted.
+
+Renji gasped dramatically, grabbing Hazama by both shoulders as if he had just uncovered a sacred life mission. "Alright, that settles it! As your locker neighbor and official best bro in 1-B, it is my solemn duty to introduce you to the Kichijoji arcade after school!"
+
+Just then, the **12:55 PM chime** rang out, sending all three of them hurrying back into Class 1-B to their seats.
+
+The afternoon passed in a steady rhythm of chalkboards, scribbling pens, and Hazama carefully taking notes in his borrowed light-blue notebook. Finally, at **3:15 PM**, Ms. Mizuki closed her attendance binder and clapped her hands.
+
+"That's a wrap for day two, 1-B! Club sign-ups are still going on in the courtyard, so don't forget to check them out. See you tomorrow!"
+
+The moment Ms. Mizuki stepped out, Renji bounced over to the window corner with his bag slung over one shoulder, grinning from ear to ear.
+
+"Alright, Hazama! Time to hit Sunroad for your notebook—and then, your very first arcade!" Renji declared, before glancing over at Aoi. "Yo, Tachibana, you coming too? Gotta make sure he doesn't accidentally punch a game cabinet into orbit!"
+
+Aoi paused mid-zip on her satchel, her cheeks warming slightly as she tried to look strictly practical. "I—I live in that direction anyway, and *someone* needs to make sure he actually buys a notebook and pencil instead of blowing his allowance on claw machines."
+
+Renji grinned. "Awesome, squad's rolling out! You ready to head down to the lockers, Hazama?"
