@@ -49,3 +49,15 @@ Aoi's ears flared bright pink as she opened her own shoe cubby two rows over. "I
 Renji burst out laughing. *"Climb a train station?! Okay, I definitely need the full story at lunch!"* He shoved his sneakers into Locker #19, slipped on his white *uwabaki*, and tapped the door of **Locker #18** for Hazama.
 
 "Anyway, actual classes start today—first period's in ten minutes," Renji said, eyeing Hazama's bulging canvas duffel bag with a grin. "Wait... you *did* bring notebooks and pencils today, right? Or is that bag still ninety percent giant rice balls?"
+
+"Oh, a notebook and a pencil? I needed that?" Hazama asked blankly.
+
+Renji slapped his forehead, cracking up all over again. *"BRO!! It's SCHOOL!! What were you gonna take notes with, a bamboo stick?!"*
+
+Two rows over, Aoi froze with one *uwabaki* halfway on. Slowly, she turned around and stared at Hazama in quiet, exhausted disbelief.
+
+"You... came to the first day of actual classes without a single pencil or notebook?" Aoi said, her voice flat.
+
+Shaking her head with a long sigh, she finished slipping on her indoor shoes, walked over to **Locker #18**, and unzipped her neat leather satchel. Because she was Aoi Tachibana, she naturally had an immaculate spare **light-blue B5 notebook** and a **spare mechanical pencil** tucked inside.
+
+"Here," Aoi said, holding them out to him with a small, exasperated huff. "You can borrow these for today—just make sure you buy your own at the stationery shop in Sunroad after school, okay? And swap your shoes into Locker 18 before we head up!"

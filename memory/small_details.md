@@ -1,7 +1,7 @@
 # Small Details Ledger ("Never Forget")
 
 ## Borrowed & Shared Items
-- *(None yet)*
+- **Light-blue B5 notebook & mechanical pencil:** Lent by Aoi Tachibana to Hazama on Tuesday morning (April 9) because he didn't know he needed school supplies.
 
 ## Promises & Plans
 - **Tomorrow (Tuesday, April 9) — 7:55 AM:** Aoi promised to walk past Hazama's corner in Kichijoji-Minamicho so they can walk to school together (and keep him away from train ticket gates).
