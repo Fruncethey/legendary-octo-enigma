@@ -61,3 +61,19 @@ Two rows over, Aoi froze with one *uwabaki* halfway on. Slowly, she turned aroun
 Shaking her head with a long sigh, she finished slipping on her indoor shoes, walked over to **Locker #18**, and unzipped her neat leather satchel. Because she was Aoi Tachibana, she naturally had an immaculate spare **light-blue B5 notebook** and a **spare mechanical pencil** tucked inside.
 
 "Here," Aoi said, holding them out to him with a small, exasperated huff. "You can borrow these for today—just make sure you buy your own at the stationery shop in Sunroad after school, okay? And swap your shoes into Locker 18 before we head up!"
+
+"Oh, ok. Thanks, Tachibana-san!" Hazama said, taking the light-blue notebook and mechanical pencil before swapping his outdoor shoes neatly into Locker #18 and slipping on his white *uwabaki*.
+
+"Y-you're welcome," Aoi murmured, looking away slightly with a faint, satisfied smile. "Just don't lose that pencil—it's my favorite backup."
+
+The three of them headed up the East Wing stairs and slipped into **Class 1-B** just ahead of the warning chime. At the front lectern, **Ms. Mizuki** stood beside a towering stack of crisp new textbooks, sipping from her coffee mug.
+
+"Morning, Class 1-B!" Ms. Mizuki called out cheerfully. "Grab one of each textbook from the front table on your way to your seats—first period starts in two minutes!"
+
+Renji scooped up an armload of books with an exaggerated groan—*"Ugh, why are high school textbooks shaped like bricks?!"*—and trudged off to his middle-row desk.
+
+Hazama and Aoi carried their stacks back to the window corner. Sitting down at his desk, Hazama set the borrowed light-blue notebook and mechanical pencil beside the fresh textbooks just as Aoi settled neatly into the seat next to him.
+
+Aoi clicked her pastel-yellow rabbit pen, glanced sideways at the pristine textbooks on his desk, and leaned in slightly to whisper:
+
+*"First period is **Modern Japanese** with Mr. Saito. Wait... when you were homeschooled, did you actually use normal textbooks like these?"*

@@ -1,12 +1,13 @@
 # Current State
 
-- **Story Status:** Chapter 2 — Scene 2 (School Genkan, Shoe Lockers #18 & #19)
+- **Story Status:** Chapter 2 — Scene 3 (Class 1-B Homeroom, Before 1st Period)
 - **Date & Day:** Tuesday, April 9 (Spring — Day 2 of School)
-- **Time of Day:** 8:14 AM
+- **Time of Day:** 8:23 AM
 - **Weather:** Crisp, sunny spring morning
-- **Location:** Main Building Entrance (*Genkan*), Shoe Lockers #18–19, Sakuramachi High School
+- **Location:** Class 1-B Homeroom (2nd Floor, East Wing, Sakuramachi High School)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (by Locker #18, outdoor shoes still on)
-  - **Aoi Tachibana** (holding out a spare light-blue B5 notebook and a mechanical pencil to Hazama)
-  - **Renji Takahashi** (at Locker #19, laughing)
-- **Immediate Situation:** Hazama didn't know he needed a notebook and pencil. Renji cracked up, and Aoi pulled a spare light-blue B5 notebook and mechanical pencil out of her satchel—holding them out to lend him for the day and reminding him to swap his shoes into Locker #18.
+  - **Hazama Sarunoboru** (seated at his back-row window desk with new textbooks + Aoi's borrowed light-blue B5 notebook & mechanical pencil)
+  - **Aoi Tachibana** (seated next to Hazama, clicking her pastel-yellow rabbit pen)
+  - **Renji Takahashi** (middle row)
+  - **Ms. Mizuki** (at the front lectern)
+- **Immediate Situation:** They swapped shoes, picked up their new textbooks, and sat down in Class 1-B just before first period (Modern Japanese). Aoi leaned over and quietly asked Hazama if he actually used normal textbooks like these when he was homeschooled.
