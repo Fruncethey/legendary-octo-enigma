@@ -25,3 +25,5 @@
 - **8:10 AM:** Aoi buttons Hazama's tight top *gakuran* button at the crosswalk so he passes Mr. Kurosawa's gate check; Renji spots them arriving at the *genkan* together.
 - **8:14 AM:** Realizing Hazama didn't bring school supplies, Aoi lends him a spare light-blue B5 notebook and mechanical pencil.
 - **8:23 AM:** Class 1-B picks up their new textbooks; Hazama and Aoi settle into their back-row window seats before first period.
+- **8:30 AM:** Hazama reads page 12 aloud in Modern Japanese with a subtle whispered assist from Aoi on one kanji.
+- **12:15 PM:** Lunch bell rings; Renji invites Hazama to eat in the courtyard, cafeteria, or check the rumored-unlocked rooftop.

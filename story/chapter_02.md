@@ -93,3 +93,19 @@ His eyes swept down the rows—and landed squarely on the back corner by the win
 "How about our newcomer in the back? **Sarunoboru-kun**, please stand and read the first two paragraphs on page 12 aloud."
 
 Beside him, Aoi's shoulders tensed a fraction as she slid her own open textbook slightly closer so he could see the page number clearly.
+
+"Uhh. Ah, page 12," Hazama said, standing up and holding the textbook in both hands. He read the two paragraphs aloud in a loud, booming voice—only pausing once at a tricky city kanji until Aoi quietly mouthed the reading from the desk beside him, letting him finish smoothly.
+
+Mr. Saito adjusted his glasses with a faint nod. "Strong projection. Thank you, Sarunoboru-kun—you may sit."
+
+As Hazama sat back down, Aoi let out a quiet, relieved breath and whispered out of the corner of her mouth: *"Good job. You didn't even yell 'I'M FROM MY HOUSE' this time."*
+
+The rest of the morning flew by in a blur of chalk dust, rustling notebook pages, and Hazama occasionally squinting at his borrowed light-blue notebook. At **12:15 PM**, the **lunch bell** finally rang across Sakuramachi High.
+
+The moment the fourth-period teacher stepped out, Renji sprang up from his middle-row desk and bounded straight over to the back window corner, grinning from ear to ear.
+
+"Lunchtime!!" Renji cheered, peering eagerly at Hazama's heavy canvas duffel bag. "Yo, Hazama—are we finally gonna see what's inside that giant mountain brick in your bag? Come on, let's eat on the **rooftop** or in the **courtyard**!"
+
+Beside them, Aoi zipped her pencil case shut and frowned slightly. "The rooftop door is supposed to be locked by Student Council rules, Takahashi-kun. You're not planning on sneaking up there, are you?"
+
+Renji grinned shamelessly. "Hey, rumor says the latch is broken! What do you say, Hazama—courtyard, cafeteria, or should we go see if the rooftop's actually open?"
