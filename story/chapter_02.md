@@ -257,3 +257,11 @@ Reina stood up gracefully as well, offering Hazama a faint, amused smile. "Have 
 They pulled the unlocked rooftop door shut behind them and started down the East Wing stairs. Halfway down to the second floor, Renji nudged Hazama's arm with a grin.
 
 "Hey, uh—you still gotta buy your own notebook and pencil at Sunroad after school, right? Wanna hit the Kichijoji arcade with me after you grab 'em?"
+
+"Arcade? What is that?" Hazama asked, blinking.
+
+Renji stopped dead on the stairwell landing, gripping the wooden handrail as if he'd just heard devastating news. "WHAT?! You don't know what an *arcade* is?! Dude, it's only the greatest invention in city history! Giant glowing screens, fighting games, rhythm games, claw machines full of plushies—"
+
+Stepping onto the second-floor hallway outside Class 1-B, Aoi glanced back over her shoulder with a mild, exasperated sigh. "Don't corrupt him with claw machines on day two, Takahashi-kun. He still has to buy his own notebook and pencil first—and get Ms. Mizuki's signature on his Student Council form."
+
+"Oh, he'll get the notebook *and* dominate the arcade!" Renji declared, eyeing Hazama in amazement. "Wait... have you seriously never played a video game before, Hazama?!"
