@@ -1,13 +1,13 @@
 # Current State
 
-- **Story Status:** Chapter 2 — Scene 5 (School Rooftop — Lunch Break)
+- **Story Status:** Chapter 2 — Scene 5 (School Rooftop — End of Lunch Break)
 - **Date & Day:** Tuesday, April 9 (Spring — Day 2 of School)
-- **Time of Day:** 12:35 PM
+- **Time of Day:** 12:45 PM
 - **Weather:** Clear blue sky, warm spring breeze
 - **Location:** Sakuramachi High School Rooftop
 - **Characters Present:**
-  - **Hazama Sarunoboru** (just ate his volleyball-sized rice ball AND Aoi's entire bento)
-  - **Aoi Tachibana** (scarlet-faced, holding Reina's spare convenience-store sandwich, glaring at Hazama)
-  - **Renji Takahashi** (rolling on the concrete laughing)
-  - **Reina Kisaragi** (gave Aoi her spare sandwich, shaking with silent laughter)
-- **Immediate Situation:** Hazama ate Aoi's *entire* bento instead of just one piece of *tamagoyaki*. Aoi shrieked, Reina gave Aoi a spare convenience-store sandwich, and Aoi just glared at Hazama asking: *"Please tell me you're at least full now?!"*
+  - **Hazama Sarunoboru** (standing/sitting on the rooftop, "kinda" full)
+  - **Aoi Tachibana** (eating Reina's sandwich, shyly asking Hazama if her bento was good)
+  - **Renji Takahashi** (groaning in disbelief at Hazama's appetite)
+  - **Reina Kisaragi** (capping her thermos, reminding Hazama about Ms. Mizuki's signature by Friday)
+- **Immediate Situation:** Hazama said he's "kinda" full. Aoi shyly asked if her homemade bento was at least good, and Reina reminded everyone afternoon classes start in ten minutes (and that she'll pass Hazama's application back to Aoi so he can get Ms. Mizuki's signature by Friday).

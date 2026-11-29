@@ -233,3 +233,13 @@ Reina covered her mouth with both hands, her shoulders shaking with silent mirth
 Aoi exhaled sharply, accepting the sandwich with a grateful nod before whipping her glare right back onto Hazama's completely satisfied face.
 
 "...Wait. Please tell me you're at least *full* now?!"
+
+"Uh, yeah, kinda, I suppose," Hazama said, patting his stomach lightly.
+
+Renji groaned into the concrete. *"'KINDA'?! Dude, you're an actual black hole!"*
+
+Aoi let out a long, defeated breath and unwrapped Reina's convenience-store sandwich. Still, as she set her empty pale-yellow bento box neatly to the side, a tiny, reluctant flicker of curiosity crossed her face—and her ears pinked just a fraction.
+
+"W-well..." Aoi mumbled, not quite looking at him. "Was it at least good? You ate it so fast I couldn't even tell if you tasted it."
+
+Beside her, Reina glanced down at her wristwatch—**12:45 PM**—and gently capped her thermos. "Afternoon classes start in ten minutes, everyone. By the way, 'Hazam'-kun, I'll pass your Provisional Application back to Tachibana-san later so you can get Ms. Mizuki's signature before Friday."
