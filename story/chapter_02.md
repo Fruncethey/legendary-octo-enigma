@@ -145,3 +145,15 @@ Renji scrambled backward an inch on the concrete, staring at it with his conveni
 Sitting neatly on the wooden bench, Aoi untied her pale-yellow bento cloth to reveal an impeccably organized lunch—golden *tamagoyaki*, tiny cherry tomatoes, sesame greens, and neat rice. She stared at Hazama's massive rice ball for a beat, then let out a quiet, helpless laugh.
 
 "Honestly, I don't even know why I'm surprised," Aoi smiled, picking up her chopsticks. "Is there anything inside that thing, or is it literally just five bowls of rice packed together?"
+
+"Uh... dunno," Hazama said, turning the bamboo-wrapped sphere over in his hands. "My mom just handed this to me."
+
+Renji snorted into his sandwich. "A mystery rice cannonball! Well, take a bite, man—let's see what's inside! Could be salmon, could be pickled plum, could be an entire roasted chicken!"
+
+Aoi giggled softly behind her hand. "An entire chicken wouldn't even surprise me at this point..."
+
+She picked up a neat slice of golden *tamagoyaki* with her chopsticks, paused for half a second, and held her bento slightly toward Hazama with a faint pink tinge on her cheeks.
+
+"Well... if it *is* just plain rice, you can have a piece of *tamagoyaki*, Sarunoboru-kun," Aoi said quietly. "My mom always packs extra anyway."
+
+Behind Aoi's shoulder, Renji froze mid-chew, his eyes going wide as saucers as he stared at the homemade bento being offered to Hazama.
