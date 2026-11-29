@@ -1,13 +1,13 @@
 # Current State
 
-- **Story Status:** Chapter 2 — Scene 3 (Class 1-B Homeroom, Before 1st Period)
+- **Story Status:** Chapter 2 — Scene 3 (1st Period: Modern Japanese)
 - **Date & Day:** Tuesday, April 9 (Spring — Day 2 of School)
-- **Time of Day:** 8:23 AM
+- **Time of Day:** 8:30 AM
 - **Weather:** Crisp, sunny spring morning
 - **Location:** Class 1-B Homeroom (2nd Floor, East Wing, Sakuramachi High School)
 - **Characters Present:**
-  - **Hazama Sarunoboru** (seated at his back-row window desk with new textbooks + Aoi's borrowed light-blue B5 notebook & mechanical pencil)
-  - **Aoi Tachibana** (seated next to Hazama, clicking her pastel-yellow rabbit pen)
-  - **Renji Takahashi** (middle row)
-  - **Ms. Mizuki** (at the front lectern)
-- **Immediate Situation:** They swapped shoes, picked up their new textbooks, and sat down in Class 1-B just before first period (Modern Japanese). Aoi leaned over and quietly asked Hazama if he actually used normal textbooks like these when he was homeschooled.
+  - **Hazama Sarunoboru** (back-row window desk; just called on by Mr. Saito to stand and read page 12 aloud)
+  - **Aoi Tachibana** (seated next to Hazama, nudging her open textbook slightly closer to help him find page 12)
+  - **Renji Takahashi** (middle row, watching with an amused grin)
+  - **Mr. Saito** (silver-haired Modern Japanese teacher at the lectern)
+- **Immediate Situation:** First period (Modern Japanese) started. Mr. Saito just called on Hazama to stand and read the first two paragraphs on page 12 aloud.

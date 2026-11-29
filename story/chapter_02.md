@@ -77,3 +77,19 @@ Hazama and Aoi carried their stacks back to the window corner. Sitting down at h
 Aoi clicked her pastel-yellow rabbit pen, glanced sideways at the pristine textbooks on his desk, and leaned in slightly to whisper:
 
 *"First period is **Modern Japanese** with Mr. Saito. Wait... when you were homeschooled, did you actually use normal textbooks like these?"*
+
+"Of course I did," Hazama replied.
+
+Aoi blinked, slightly surprised, then smiled faintly. "Well, good! Sorry for doubting you again."
+
+Right on cue, the **first-period chime** rang through the classroom. Ms. Mizuki gave the class a cheerful wave on her way out—*"Have fun in Modern Japanese, everyone!"*—and a tall, silver-haired teacher with rectangular glasses, **Mr. Saito**, strode up to the lectern.
+
+"Stand. Bow. Sit," the class chanted in practiced unison as Aoi gave Hazama a quick, subtle nod to follow along.
+
+Mr. Saito opened his textbook smoothly. "Alright, first-years. Turn to **page 12**—today we're starting with a short spring essay on city life and changing seasons. Let's hear a few voices."
+
+His eyes swept down the rows—and landed squarely on the back corner by the window.
+
+"How about our newcomer in the back? **Sarunoboru-kun**, please stand and read the first two paragraphs on page 12 aloud."
+
+Beside him, Aoi's shoulders tensed a fraction as she slid her own open textbook slightly closer so he could see the page number clearly.
