@@ -243,3 +243,17 @@ Aoi let out a long, defeated breath and unwrapped Reina's convenience-store sand
 "W-well..." Aoi mumbled, not quite looking at him. "Was it at least good? You ate it so fast I couldn't even tell if you tasted it."
 
 Beside her, Reina glanced down at her wristwatch—**12:45 PM**—and gently capped her thermos. "Afternoon classes start in ten minutes, everyone. By the way, 'Hazam'-kun, I'll pass your Provisional Application back to Tachibana-san later so you can get Ms. Mizuki's signature before Friday."
+
+"Oh, ok!" Hazama said brightly—then glanced down at Renji. "Also, quiet down, Renji. You're too loud in my ear."
+
+Renji blinked, slapped both hands over his mouth, and whispered dramatically: *"My bad, my bad, mountain boss!"*
+
+Aoi's cheeks puffed out slightly as she realized Hazama had completely skipped answering whether her bento was good. She tucked her empty pale-yellow box neatly back into its cloth and stood up from the bench with a small huff.
+
+"Hmph. Fine, keep it a mystery then," Aoi muttered, slinging her satchel strap onto her shoulder. "We should head back down to 1-B before the chime rings."
+
+Reina stood up gracefully as well, offering Hazama a faint, amused smile. "Have a good afternoon, 'Hazam'-kun. Try not to eat anyone else's lunch."
+
+They pulled the unlocked rooftop door shut behind them and started down the East Wing stairs. Halfway down to the second floor, Renji nudged Hazama's arm with a grin.
+
+"Hey, uh—you still gotta buy your own notebook and pencil at Sunroad after school, right? Wanna hit the Kichijoji arcade with me after you grab 'em?"
