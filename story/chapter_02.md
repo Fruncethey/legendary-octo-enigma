@@ -173,3 +173,17 @@ All three of them froze—expecting Mr. Kurosawa with his clipboard. Instead, **
 Reina paused, her dark-violet eyes sweeping over the bent padlock latch, Aoi's flustered face, Renji's guilty grin, and the bowling-ball-sized rice sphere in Hazama's hands.
 
 "Well, well," Reina murmured, a slow, dry smile curving her lips. "I came up here for some quiet air, and instead I find our top first-year candidate... conducting a thorough rooftop inspection?"
+
+"Oh, hey, Kisaragi-san!" Hazama greeted her cheerfully.
+
+Aoi immediately scrambled up from the bench, bowing stiffly. "P-President! I can explain! The padlock latch was already broken when we checked it, so I was just—uh—documenting the campus safety hazard before reporting it to you!"
+
+Reina raised one sleek eyebrow, her gaze gliding over the open bento boxes and Hazama's bowling-ball-sized rice sphere. Calmly, she walked over to the wooden bench, sat down beside Aoi, and unscrewed the lid of her thermos, releasing the warm aroma of roasted green tea.
+
+"Documenting it over lunch. Very thorough, Tachibana-san," Reina said smoothly.
+
+Renji let out a huge breath of relief. *"Wait—you're not gonna write us up, President?!"*
+
+"Since I technically came up here for some fresh air myself, it would be hypocritical to report you," Reina replied evenly, taking a serene sip from her thermos cup. "Let's just agree the latch broke five minutes ago, and you three are keeping an eye on it."
+
+Her dark-violet eyes flicked back to Hazama's hands with dry amusement. "Besides... I'm mildly curious what 'Hazam'-kun is actually eating."
