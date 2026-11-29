@@ -215,3 +215,21 @@ Aoi blinked twice, stunned—and then a bright, flustered pink spread across her
 Renji clapped both hands over his mouth, shaking violently with silent laughter. *"OOOOOH!! DID SHE JUST ALMOST SAY 'SAY AHH'?! PRESIDENT, DID YOU HEAR THAT?!"*
 
 Reina took a serene sip of her roasted green tea, smiling faintly. "I heard nothing, Takahashi-kun. My ears are purely ornamental."
+
+"Ah, ok," Hazama said brightly.
+
+He leaned in, ate the slice of *tamagoyaki*—and before Aoi could even lower her chopsticks, he cheerfully scooped up the rest of her cherry tomatoes, sesame greens, and rice, polishing off **her entire bento** in three seconds flat.
+
+Dead silence fell over the rooftop.
+
+Aoi stared down at the completely empty, spotless bento box resting in her lap. Her chopsticks stayed frozen in midair. Slowly, her left eye began to twitch.
+
+"S-S-SARUNOBORU-KUN!!" Aoi shrieked, her face turning scarlet. "I SAID *A PIECE* OF TAMAGOYAKI!! THAT WAS MY *ENTIRE LUNCH*!!"
+
+Renji rolled sideways onto the concrete, howling with laughter and clutching his ribs. *"HAHAHA!! HE ATE THE WHOLE BOX!! OH MAN, MY STOMACH HURTS!!"*
+
+Reina covered her mouth with both hands, her shoulders shaking with silent mirth. After a beat, she reached into her bag and calmly slid an **untouched convenience-store sandwich** across the wooden bench toward Aoi. "Here, Tachibana-san. I picked up an extra one this morning."
+
+Aoi exhaled sharply, accepting the sandwich with a grateful nod before whipping her glare right back onto Hazama's completely satisfied face.
+
+"...Wait. Please tell me you're at least *full* now?!"

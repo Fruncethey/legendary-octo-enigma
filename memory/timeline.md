@@ -29,3 +29,4 @@
 - **12:15 PM:** Lunch bell rings; Renji invites Hazama to eat in the courtyard, cafeteria, or check the rumored-unlocked rooftop.
 - **12:22 PM:** Hazama, Aoi, and Renji discover the rooftop latch is indeed broken and settle on the sunlit rooftop for lunch.
 - **12:28 PM:** President **Reina Kisaragi** catches Hazama, Aoi, and Renji having lunch on the off-limits rooftop.
+- **12:35 PM:** Hazama inhales his giant rice ball and then eats Aoi's entire homemade bento; Reina gives Aoi a spare sandwich.

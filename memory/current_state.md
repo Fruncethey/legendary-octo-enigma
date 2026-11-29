@@ -2,12 +2,12 @@
 
 - **Story Status:** Chapter 2 — Scene 5 (School Rooftop — Lunch Break)
 - **Date & Day:** Tuesday, April 9 (Spring — Day 2 of School)
-- **Time of Day:** 12:33 PM
+- **Time of Day:** 12:35 PM
 - **Weather:** Clear blue sky, warm spring breeze
-- **Location:** Sakuramachi High School Rooftop (wooden bench by the water tower)
+- **Location:** Sakuramachi High School Rooftop
 - **Characters Present:**
-  - **Hazama Sarunoboru** (just finished his entire volleyball-sized rice ball in record time)
-  - **Aoi Tachibana** (beet-red, holding out a slice of *tamagoyaki* with her chopsticks after accidentally almost saying "Say 'ahh'")
-  - **Renji Takahashi** (dying laughing at Aoi)
-  - **Reina Kisaragi** (serenely sipping tea, pretending not to hear)
-- **Immediate Situation:** Hazama inhaled the giant rice ball in seconds and asked for Aoi's bento. Aoi blushed furiously, held out a piece of *tamagoyaki* on her chopsticks, and accidentally blurted *"Say 'ahh'—uh, I mean, here!"*
+  - **Hazama Sarunoboru** (just ate his volleyball-sized rice ball AND Aoi's entire bento)
+  - **Aoi Tachibana** (scarlet-faced, holding Reina's spare convenience-store sandwich, glaring at Hazama)
+  - **Renji Takahashi** (rolling on the concrete laughing)
+  - **Reina Kisaragi** (gave Aoi her spare sandwich, shaking with silent laughter)
+- **Immediate Situation:** Hazama ate Aoi's *entire* bento instead of just one piece of *tamagoyaki*. Aoi shrieked, Reina gave Aoi a spare convenience-store sandwich, and Aoi just glared at Hazama asking: *"Please tell me you're at least full now?!"*
