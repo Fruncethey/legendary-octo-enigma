@@ -137,3 +137,11 @@ Aoi stepped out first, dutifully poking the bent metal latch with the end of her
 Renji immediately flopped onto the sunlit concrete beside a wooden bench against the water-tower wall, grinning up at Hazama.
 
 "Man, this spot is awesome! Alright, Hazama—open that duffel bag! Let's see what kind of monster mountain lunch you brought today!"
+
+Hazama unzipped his heavy duffel bag and pulled out a **giant ball of rice** wrapped in fresh bamboo leaf—easily the size of a bowling ball, smelling faintly of toasted miso and roasted sesame.
+
+Renji scrambled backward an inch on the concrete, staring at it with his convenience-store egg sandwich frozen halfway to his mouth. *"BRO—THAT'S NOT AN ONIGIRI, THAT'S A CANNONBALL!!"* he yelped. *"You're telling me you eat one of those every single day?!"*
+
+Sitting neatly on the wooden bench, Aoi untied her pale-yellow bento cloth to reveal an impeccably organized lunch—golden *tamagoyaki*, tiny cherry tomatoes, sesame greens, and neat rice. She stared at Hazama's massive rice ball for a beat, then let out a quiet, helpless laugh.
+
+"Honestly, I don't even know why I'm surprised," Aoi smiled, picking up her chopsticks. "Is there anything inside that thing, or is it literally just five bowls of rice packed together?"
